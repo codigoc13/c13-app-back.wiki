@@ -1,1 +1,1 @@
-footer
+Escuela de código C13
