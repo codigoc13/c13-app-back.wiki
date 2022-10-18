@@ -27,7 +27,7 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
 
 
 ### Método de evaluación
-_TODO: Crear método de evaluación y poner link acá_
+Ver [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
 
 ### Resumen de criterios de evaluación
  - Calificación < 3.5 (No aprobado)
