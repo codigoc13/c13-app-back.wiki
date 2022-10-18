@@ -1,4 +1,4 @@
-# Proyecto Integrador Back Node JS - C13 App
+# C13 App Back - Proyecto Integrador Node JS
 
 **C13 App** será una aplicación web que gestionará a los participantes, las rutas académicas, sus módulos y las noticias de la escuela de programación C13.
 
