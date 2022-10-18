@@ -13,6 +13,9 @@ _Acá va la lógica del negocio - Por definir_
 ### Modelos - Entidades
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
+### Endpoints solicitados
+_Acá van los endpoints solicitados_ 
+
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
 - El diagrama debe contener la totalidad de:
