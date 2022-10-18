@@ -14,7 +14,7 @@ _Acá va la lógica del negocio - Por definir_
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
 ### Endpoints solicitados
-_Acá van los endpoints solicitados_ 
+Ver [endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Endpoints-solicitados)
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
