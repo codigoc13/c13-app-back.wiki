@@ -1,6 +1,4 @@
-# Fase 1
-
-## Objetivo
+### Objetivo
 Realizar el diagrama de la interacción de los modelos, controladores y vistas (endpoints - rutas) que describa la lógica del negocio.
 
 ### Enunciado
