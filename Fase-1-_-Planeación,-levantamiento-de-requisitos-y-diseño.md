@@ -8,7 +8,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 - Se usará Jira **_TODO: Generar proyecto y anexar link acá_** como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective.
 
 ### Lógica del negocio
-_Acá va la lógica del negocio - Por definir_
+_Acá va la lógica del negocio - Por definir con las historias de usuario_
 
 ### Modelos - Entidades
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
