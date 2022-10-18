@@ -5,7 +5,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 - [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos)
 
-- Se usará Jira _TODO: Generar proyecto y anexar link acá_ como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective.
+- Se usará Jira **_TODO: Generar proyecto y anexar link acá_** como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective.
 
 ### Lógica del negocio
 _Acá va la lógica del negocio - Por definir_
