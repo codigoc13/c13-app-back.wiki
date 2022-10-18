@@ -12,9 +12,13 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
-- Criterio 1
-- Criterio 2
-- Criterio 3
+- El diagrama debe contener la totalidad de:
+  - Los modelos - entidades con sus características
+  - Los controladores necesarios modulados lógicamente
+  - Las rutas necesarias moduladas lógicamente
+
+- El diagrama debe contener las relaciones entre las entidades - modelos, los controladores y las rutas que describa la lógica del negocio de la app.
+
 
 ### Método de evaluación
 _TODO: Crear método de evaluación y poner link acá_
