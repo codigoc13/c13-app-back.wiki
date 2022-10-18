@@ -1,3 +1,5 @@
+## Endpoints solicitados por el frontend
+
 Carreras - `career`
 - getAllCareers
 - getCareerById/id
