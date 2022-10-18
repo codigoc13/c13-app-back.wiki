@@ -5,7 +5,7 @@
 ### Objetivo
 Crear el API-REST Back de **C13 App**.
 
-### Nombre del proyecto
+### Proyecto
 c13-app-back
 
 ### Fases de la creación del proyecto
