@@ -29,7 +29,7 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
 ### Método de evaluación
 Ver [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
 
-### Resumen de criterios de evaluación
+#### Resumen de criterios de evaluación
 
 Alcance | Emplear los conocimientos adquiridos en el módulo Node JS para crear un diseño de interacción entre los principales nodos de una arquitectura modelo - vista - controlador para planear el funcionamiento y la lógica del negocio del API - REST back de C13 App.
 -- | --
