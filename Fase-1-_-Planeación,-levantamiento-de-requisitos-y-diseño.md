@@ -1,5 +1,5 @@
-### Objetivo
-Realizar el diagrama de la interacción de los modelos, controladores y vistas (endpoints - rutas) que describa la lógica del negocio.
+### Objetivos
+- Realizar el diagrama de la interacción de los modelos, controladores y rutas (endpoints) que describa la lógica del negocio.
 
 ### Enunciado
 
