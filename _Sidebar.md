@@ -1,2 +1,2 @@
-- [Proyecto integrador - Módulo Node JS](https://github.com/codigoc13/pi-c13-back/wiki/Proyecto-Integrador-C13-Back---Node-JS)
+- [Proyecto Integrador C13 Back Node JS](https://github.com/codigoc13/pi-c13-back/wiki/Proyecto-Integrador-C13-Back---Node-JS)
 - [Fase 1](https://github.com/codigoc13/proyecto-integrador-node-Js/wiki/Fase-1)
