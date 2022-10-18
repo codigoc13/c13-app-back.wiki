@@ -1,7 +1,233 @@
 # Fase 1
 
-Enunciado
-Para el primer proyecto se realizará el modelo de datos de la aplicación web oficial de la escuela de programación de software Código C13, este modelo de datos estará conformado por 5 entidades principales: Noticias, Usuario, Carrera, Módulo, Grupo. Este primer proyecto servirá para afianzar los conocimientos y conceptos vistos en clase, aplicar las formas normales, construir el MER, implementar buenas prácticas, además de usar las herramientas de manipulación de BD vistas en clase e ir consolidando las bases del proyecto integrador general de carrera. Este proyecto será realizado en equipos de máximo 3 participantes, en caso de no tener múltiplos de 3 en el curso, el formador determinará la conformación de alguno de los equipos. Se usará [Jira](https://codigoc13.atlassian.net/jira/software/projects/SWOC/boards/1) como herramienta de administración de proyectos, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: Product Owner, Scrum Master, Team developer y algunas de las ceremonias tales como Planning, daily, sprint review, Sprint retrospective.
+## Enunciado
+Para la primera fase se realizará el diagrama de la interacción de los modelos, controladores y vistas (endpoints - rutas). 
+
+### Modelos - Entidades
+
+- **Noticia:** `novelty`  
+Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje JS.
+```js
+// novelty
+{
+  // id generado automáticamente por la BD
+  id: { 
+    type: ObjectId,
+    required: true,
+  },
+  tittle: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+  imgUrl: {
+    type: String,
+    required: true,
+  },
+  imgUrl: {
+    type: Datetime,
+    required: true,
+  },
+  author: {
+    type: String,
+    required: true,
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    required: true,
+  },
+}
+```
+
+- **Carrera:** `career `  
+```js
+// career
+{
+  // Generado automáticamente por la BD
+  id: {
+    type: ObjectId,
+    required: true,
+  },
+  name: {
+    type: String,
+    required: true,
+  },
+  // TODO: confirmar
+  idProm: {
+    type: String,
+  },
+  duration: {
+    type: Number,
+    required: true,
+  },
+  maxCapacity: {
+    type: Number,
+    required: true,
+  },
+  minCapacity: {
+    type: Number,
+    required: true,
+  },
+  // Validar, esto sería una consulta
+  currentQtyStudents: {
+    type: Number,
+    required: true,
+  },
+  coursesList: {
+    type: Array,
+    required: true,
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    required: true,
+  },
+}
+```
+- **Usuario:** `user`  
+```js
+{
+  // Generado automáticamente por la BD
+  id: {
+    type: ObjectId,
+    required: true,
+  },
+  fullname: {
+    type: String,
+    required: true,
+  },
+  documentNumber: {
+    type: String,
+    required: true,
+  },
+  typeNumber: {
+    type: String,
+    required: true,
+  },
+  // Confirmar 
+  username: {
+    type: String,
+    required: true,
+    //example: ceo@example.com
+  },
+  role: {
+    type: String,
+    required: true,
+  },
+  address: {
+    type: String,
+    required: true,
+  },
+  avatar_url: {
+    type: String,
+    required: true,
+  },
+  email: {
+    type: String,
+    required: true,
+  },
+  notification_email: {
+    type: Booelan,
+    required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+  },
+  // ¿A qué nos referimos con esto?
+  timezone: {
+    type: Datetimeoffset,
+    required: true,
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    required: true,
+  },
+}
+```
+- **Curso - módulo:** `course`
+
+```js
+{
+  // Generado automáticamente por la BD
+  id: {
+    type: ObjectId,
+    required: true,
+  },
+  name: {
+    type: String,
+    required: true,
+  },
+  idCareer: {
+    type: ObjectId,
+    required: true,
+  },
+  // ¿Duración en qué?
+  duration: {
+    type: Number,
+    required: true,
+  },
+  maxCapacity: {
+    type: Number,
+    required: true,
+  },
+  minCapacity: {
+    type: Number,
+    required: true,
+  },
+  // Validar, esto sería una consulta
+  currentQtyStudents: {
+    type: Number,
+    required: true,
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    required: true,
+  },
+}
+```  
+- **Artículo:** `article`
+
+```js
+{
+  id: {
+    type: ObjectId,
+    required: true,
+  },
+  tittle: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+}
+
+```
+
+Este proyecto será realizado en los equipos que se muestran en el siguiente documento. 
+
+Se usará Jira _TODO: Generar proyecto y anexar link acá_ como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: Product Owner, Scrum Master, Team developer y algunas de las ceremonias tales como Planning, daily, sprint review, Sprint retrospective.
+
 Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
 La entrega deberá realizarla el líder del equipo vía GitHub mediante repositorio público con README.md que explique el proyecto.
