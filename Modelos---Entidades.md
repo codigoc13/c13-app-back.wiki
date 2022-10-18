@@ -1,4 +1,4 @@
-### Modelos - Entidades
+# Se listan los modelos y sus características
 
 - **Noticia:** `novelty`  
 Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje JS.
