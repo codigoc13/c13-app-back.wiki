@@ -1,0 +1,1 @@
+# Se listan los equipos con su nombre e integrantes
