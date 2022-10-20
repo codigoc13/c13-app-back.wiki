@@ -113,7 +113,7 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   username: {
     type: String,
     required: true,
-    //example: ceo@example.com
+    //seraleman
   },
   role: {
     type: String,
