@@ -3,17 +3,31 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 ### Enunciado
 
-- [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos)
+- [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos) _por confirmar con los participantes_
 
-- Se usará Jira **_TODO: Generar proyecto y anexar link acá_** como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective.
-
-### Lógica del negocio
-_Acá va la lógica del negocio - Por definir con las historias de usuario_
+- Se usará GitHub como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective. _La consulta de las diferentes herramientas que GitHub tiene para esto es punto a evaluar estipulado en las rúbricas de evaluación._
 
 ### Modelos - Entidades
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
-### Endpoints solicitados
+### Lógica del negocio
+- Existirán 2 roles: 'ADMIN_ROLE', 'USER_ROLE' _por confirmar_
+- Los usuarios públicos podrán ver noticias generales y artículos en la página web, estos no tienen rol.
+- Los usuarios (user_role) podrán:
+  - Hacer login en la app 
+  - Visualizar la ruta en la que se encuentran y los módulos de esta.
+  - Modificar algunos de sus datos
+- Los usuarios administradores podrán:
+  - Hacer login en la app
+  - Gestionar (CRUD) usuarios (USER_ROLE) _*La eliminación de los usuarios será en modo soft delete_
+  - Gestionar (CRUD) usuarios administrativos (ADMIN_ROLE) _*La eliminación de los usuarios será en modo soft delete_
+  - Gestionar (CRUD) noticias
+  - Gestionar (CRUD) artículos
+  - Gestionar (CRUD) carreras
+  - Gestionar (CRUD) módulos
+- Las carreras tienen una lista de módulos
+
+### Endpoints solicitados _- por completar con los participantes_
 Ver [endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Endpoints-solicitados)
 
 ### Criterios de aceptación
@@ -24,7 +38,6 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
   - Las rutas necesarias moduladas lógicamente
 
 - El diagrama debe contener las relaciones entre las entidades - modelos, los controladores y las rutas que describa la lógica del negocio de la app.
-
 
 ### Método de evaluación
 Ver [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
@@ -46,7 +59,7 @@ Cuantitativa | Cualitativa
 -- | --
  Ponderado < 3.5 | No aprobado
  Ponderado >= 3.5 | Aprobado
- Ponderado > 4 | Bueno
+ Ponderado >= 4 | Bueno
  Ponderado >= 4.5 | Muy bueno
  Ponderado = 5 | Excelente
 
