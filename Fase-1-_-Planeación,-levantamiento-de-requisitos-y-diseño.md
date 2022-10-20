@@ -3,15 +3,15 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 ### Enunciado
 
-- [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos) _por confirmar con los participantes_
+- [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos) _*por confirmar con los participantes_
 
 - Se usará GitHub como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective. _La consulta de las diferentes herramientas que GitHub tiene para esto es punto a evaluar estipulado en las rúbricas de evaluación._
 
 ### Modelos - Entidades
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
-### Lógica del negocio
-- Existirán 2 roles: 'ADMIN_ROLE', 'USER_ROLE' _por confirmar_
+### Lógica del negocio _*por escuchar propuestas de los participantes_
+- Existirán 2 roles: 'ADMIN_ROLE', 'USER_ROLE' _*por confirmar_
 - Los usuarios públicos podrán ver noticias generales y artículos en la página web, estos no tienen rol.
 - Los usuarios (user_role) podrán:
   - Hacer login en la app 
@@ -27,7 +27,7 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
   - Gestionar (CRUD) módulos
 - Las carreras tienen una lista de módulos
 
-### Endpoints solicitados _- por completar con los participantes_
+### Endpoints solicitados _- *por completar con los participantes_
 Ver [endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Endpoints-solicitados)
 
 ### Criterios de aceptación
