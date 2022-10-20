@@ -1,6 +1,6 @@
 # C13 App Back - Proyecto Integrador Node JS
 
-**C13 App** será una aplicación web que gestionará a los participantes, las rutas académicas, sus módulos y las noticias de la escuela de programación C13.
+**C13 App** será una aplicación web que gestionará a los participantes, las rutas académicas, sus módulos, las noticias de la escuela de programación C13 y artículos que contarán quienes somos.
 
 ### Objetivo
 Crear el API-REST Back de **C13 App**.
