@@ -11,21 +11,23 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
 ### Lógica del negocio _*por escuchar propuestas de los participantes_
-- Existirán 2 roles: 'ADMIN_ROLE', 'USER_ROLE' _*por confirmar_
-- Los usuarios públicos podrán ver noticias generales y artículos en la página web, estos no tienen rol.
-- Los usuarios (user_role) podrán:
+- Los usuarios públicos pueden ver noticias generales y artículos en la página web, estos no tienen rol.
+- Existirán 2 roles: 'ADMIN_ROLE', 'STUDENT_ROLE' _*por confirmar
+- Los usuarios (STUDENT_ROLE) pueden:
   - Hacer login en la app 
   - Visualizar la ruta en la que se encuentran y los módulos de esta.
   - Modificar algunos de sus datos
-- Los usuarios administradores podrán:
+- Los usuarios administradores pueden:
   - Hacer login en la app
-  - Gestionar (CRUD) usuarios (USER_ROLE) _*La eliminación de los usuarios será en modo soft delete_
-  - Gestionar (CRUD) usuarios administrativos (ADMIN_ROLE) _*La eliminación de los usuarios será en modo soft delete_
+  - Gestionar (CRUD) usuarios (STUDENT_ROLE) 
+  - Gestionar (CRUD) usuarios administrativos (ADMIN_ROLE)
   - Gestionar (CRUD) noticias
   - Gestionar (CRUD) artículos
   - Gestionar (CRUD) carreras
   - Gestionar (CRUD) módulos
-- Las carreras tienen una lista de módulos
+- Las carreras tienen una lista de cursos
+- Los cursos tienen una lista de carreras a las que pertenecen
+- _*La eliminación de los documentos será en modo soft delete_
 
 ### Endpoints solicitados _- *por completar con los participantes_
 Ver [endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Endpoints-solicitados)
