@@ -171,7 +171,7 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: ObjectId,
     required: true,
   },
-  // ¿Duración en qué?
+  // Duración semanas
   duration: {
     type: Number,
     required: true,
@@ -184,7 +184,7 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: Number,
     required: true,
   },
-  // Validar, esto sería una consulta
+  // Validar, esto sería una consulta- pasar a endpoint de carrera
   currentQtyStudents: {
     type: Number,
     required: true,
@@ -200,6 +200,7 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
 }
 ```  
 - **Artículo:** `article`
+Los artículos son los medios para contar quienes somos. 
 
 ```js
 {
