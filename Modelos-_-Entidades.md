@@ -22,10 +22,6 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  imgUrl: {
-    type: Datetime,
-    required: true,
-  },
   author: {
     type: String,
     required: true,
@@ -54,10 +50,12 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  // TODO: confirmar
-  idProm: {
+  // cohorte
+  cohort: {
     type: String,
+    required: true,
   },
+  // Por semana
   duration: {
     type: Number,
     required: true,
@@ -67,11 +65,6 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     required: true,
   },
   minCapacity: {
-    type: Number,
-    required: true,
-  },
-  // Validar, esto sería una consulta
-  currentQtyStudents: {
     type: Number,
     required: true,
   },
@@ -105,15 +98,13 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  typeNumber: {
+  typeDocument: {
     type: String,
     required: true,
   },
-  // Confirmar 
   username: {
     type: String,
     required: true,
-    //seraleman
   },
   role: {
     type: String,
@@ -131,17 +122,8 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  notification_email: {
-    type: Booelan,
-    required: true,
-  },
   status: {
     type: Boolean,
-    required: true,
-  },
-  // ¿A qué nos referimos con esto?
-  timezone: {
-    type: Datetimeoffset,
     required: true,
   },
   created_at: {
@@ -167,25 +149,12 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  idCareer: {
-    type: ObjectId,
+  listCareer: {
+    type: Array, // Lista de objectid career
     required: true,
   },
   // Duración semanas
   duration: {
-    type: Number,
-    required: true,
-  },
-  maxCapacity: {
-    type: Number,
-    required: true,
-  },
-  minCapacity: {
-    type: Number,
-    required: true,
-  },
-  // Validar, esto sería una consulta- pasar a endpoint de carrera
-  currentQtyStudents: {
     type: Number,
     required: true,
   },
@@ -214,6 +183,17 @@ Los artículos son los medios para contar quienes somos.
   },
   description: {
     type: String,
+    required: true,
+  },
+  author: {
+    type: String,
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
     required: true,
   },
 }
