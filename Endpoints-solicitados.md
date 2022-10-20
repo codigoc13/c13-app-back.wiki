@@ -4,9 +4,9 @@ Carreras - `career`
 - getAllCareers
 - getCareerById/id
 - addCareer
+- addCourses
 - updateCareer/id
 - deleteCareer/id
-
 
 Noticias - `novelty`
 - getAllNews
@@ -16,8 +16,12 @@ Noticias - `novelty`
 - deleteNew/id
 
 Usuarios - `user`
+- getUsers
 - getCurrentUser
-- createUser
+- getUserByRole
+- getUserByDocument
+- getUserByStatus
+- addUser
 - updateUser
 - deleteUser
 
