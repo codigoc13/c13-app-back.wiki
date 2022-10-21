@@ -2,19 +2,19 @@
 Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
 
 ### Usuarios `/api/users`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
-getDeletedUsers | Lista los usuarios borrados _(10 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=10`
-getUsersByRole | Lista los usuarios por rol de forma paginada _(10 registros por defecto)_ | `/role` | GET | `role` | `from=0` `lot=10`
-getUsersByCareer | Lista los usuarios por carrera de forma paginada _(10 registros por defecto)_ | `/career` | GET | `career` | `from=0` `lot=10`
-getUsersByCourse | Lista los usuarios por curso de forma paginada _(10 registros por defecto)_ | `/course` | GET | `course` | `from=0` `lot=10`
-getCurrentUser | Obtiene el usuario logueado | `/userLogged` | GET |
-getUserById | Obtiene un usuario por id | `/id` | GET | `id`
-getUserByDocument | Obtiene un usuario por número de documento | `/documentNumber` | GET | `documentNumber`
-addUser | Crea un usuario | `/` | POST | | | `bodyAddOrUpdateUser` | 
-updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `bodyAddOrUpdateUser` |
-deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | -- | --
+1 | getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
+2 | getDeletedUsers | Lista los usuarios borrados _(10 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=10`
+3 | getUsersByRole | Lista los usuarios por rol de forma paginada _(10 registros por defecto)_ | `/role` | GET | `role` | `from=0` `lot=10`
+4 | getUsersByCareer | Lista los usuarios por carrera de forma paginada _(10 registros por defecto)_ | `/career` | GET | `career` | `from=0` `lot=10`
+5 | getUsersByCourse | Lista los usuarios por curso de forma paginada _(10 registros por defecto)_ | `/course` | GET | `course` | `from=0` `lot=10`
+6 | getCurrentUser | Obtiene el usuario logueado | `/userLogged` | GET |
+7 | getUserById | Obtiene un usuario por id | `/id` | GET | `id`
+8 | getUserByDocument | Obtiene un usuario por número de documento | `/documentNumber` | GET | `documentNumber`
+9 | addUser | Crea un usuario | `/` | POST | | | `bodyAddOrUpdateUser` | 
+10 | updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `bodyAddOrUpdateUser` |
+11 | deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
 
 ```json
 {
