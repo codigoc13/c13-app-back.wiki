@@ -92,10 +92,22 @@ deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 ```
 ---
 
-Cursos - `course`
-- getAllCourses
-- getCourseById/id
-- addCourse
-- updateCourse/id
-- deleteCourse/id
+### Cursos `/api/courses`  
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getCourses | Lista los cursos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
+addCourse| Crea un curso | `/` | POST | | | `bodyAddOrUpdateCourse` | 
+updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCourse` |
+deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
 
+```json
+{
+  "bodyAddOrUpdateCourse": {
+    "title": "Un título",
+    "description": "Una descripción",
+    "imgUrl": "Una URL de una imagen", // confirmar
+    "userId": "El id del usuario creador"
+  }
+}
+```
