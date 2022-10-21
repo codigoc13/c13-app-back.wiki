@@ -25,8 +25,10 @@ deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
+getDeletedUsers | Lista los usuarios borrados _(10 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=10`
 getUsersByRole | Lista los usuarios por rol de forma paginada _(10 registros por defecto)_ | `/role` | GET | `role` | `from=0` `lot=10`
-getUsersByStatus | Lista los usuarios por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=10`
+getUsersByCareer | Lista los usuarios por carrera de forma paginada _(10 registros por defecto)_ | `/career` | GET | `career` | `from=0` `lot=10`
+getUsersByCourse | Lista los usuarios por curso de forma paginada _(10 registros por defecto)_ | `/course` | GET | `course` | `from=0` `lot=10`
 getCurrentUser | Obtiene el usuario logueado | `/userLogged` | GET |
 getUserById | Obtiene un usuario por id | `/id` | GET | `id`
 getUserByDocument | Obtiene un usuario por número de documento | `/documentNumber` | GET | `documentNumber`
@@ -54,6 +56,7 @@ deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
+getNoveltiesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
 getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
 addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
 updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
@@ -75,6 +78,7 @@ deleteNovelty | Elimina una carrera por id | `/id` | DELETE | `id`
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCourses | Lista los cursos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getCoursesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
 getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
 addCourse| Crea un curso | `/` | POST | | | `bodyAddOrUpdateCourse` | 
 updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCourse` |
