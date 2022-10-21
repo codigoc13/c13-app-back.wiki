@@ -26,6 +26,8 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
   - Gestionar (CRUD) carreras
   - Gestionar (CRUD) módulos
 - Las carreras tienen una lista de cursos
+- Las noticias tienen un autor
+- Los artículos pueden tener un autor
 - Los cursos tienen una lista de carreras a las que pertenecen
 - _*La eliminación de los documentos será en modo soft delete_
 
