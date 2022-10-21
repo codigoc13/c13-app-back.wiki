@@ -2,8 +2,8 @@
 
 Forma | Ubicación en la petición `request`| Acceso en el código | Ejemplo
 -- | -- | -- | -- 
-Parámetro - Segmento | Va después del último slash `/param` | `req.param` | `{{url}}/api/users/id`
-Consulta | Va después `?`. Más de uno, con `&` | `req.query` | `{{url}}/api/users?numberDocument=124578&status=true`
+Parámetro - Segmento | Va después del último `/` | `req.param` | `{{url}}/api/users/id`
+Consulta | Después `?`. Varios con `&` | `req.query` | `{{url}}/api/users?number=124578&status=true`
 Cuerpo de la petición | JSON que se manda con la petición | `req.body`
 
 ---
