@@ -1,16 +1,15 @@
 # Se listan los modelos - entidades y sus características
 
-- **Noticia:** `novelty`  
-Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje JS.
+- **Artículo:** `article`  
+Los artículos son los medios para contar quienes somos. 
+
 ```js
-// novelty
 {
-  // id generado automáticamente por la BD
-  id: { 
+  id: {
     type: ObjectId,
     required: true,
   },
-  title: {
+  tittle: {
     type: String,
     required: true,
   },
@@ -18,13 +17,8 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  imgUrl: {
+  author: {
     type: String,
-    required: true,
-  },
-  userId: { //autor
-    type: ObjectId,
-    required: true,
   },
   status: {
     type: Boolean,
@@ -42,56 +36,6 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
 }
 ```
 
-- **Carrera:** `career `  
-```js
-// career
-{
-  // Generado automáticamente por la BD
-  id: {
-    type: ObjectId,
-    required: true,
-  },
-  name: {
-    type: String,
-    required: true,
-  },
-  // cohorte
-  cohort: {
-    type: String,
-    required: true,
-  },
-  // Por semana
-  duration: {
-    type: Number,
-    required: true,
-  },
-  maxCapacity: {
-    type: Number,
-    required: true,
-  },
-  minCapacity: {
-    type: Number,
-    required: true,
-  },
-  coursesList: {
-    type: Array,
-    required: true,
-  },
-  status: {
-    type: Boolean,
-    required: true,
-    default: true
-  },
-  created_at: {
-    type: Datetime,
-    required: true,
-  },
-  modified_at: {
-    type: Datetime,
-    required: true,
-  },
-}
-```
 - **Usuario:** `user`  
 ```js
 {
@@ -147,8 +91,102 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   },
 }
 ```
-- **Curso - módulo:** `course`
 
+- **Noticia:** `novelty`  
+Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje JS.
+```js
+// novelty
+{
+  // id generado automáticamente por la BD
+  id: { 
+    type: ObjectId,
+    required: true,
+  },
+  title: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+  imgUrl: {
+    type: String,
+    required: true,
+  },
+  userId: { //autor
+    type: ObjectId,
+    required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    required: true,
+  },
+}
+
+```
+
+- **Carrera:** `career `  
+```js
+// career
+{
+  // Generado automáticamente por la BD
+  id: {
+    type: ObjectId,
+    required: true,
+  },
+  name: {
+    type: String,
+    required: true,
+  },
+  // cohorte
+  cohort: {
+    type: String,
+    required: true,
+  },
+  // Por semana
+  duration: {
+    type: Number,
+    required: true,
+  },
+  maxCapacity: {
+    type: Number,
+    required: true,
+  },
+  minCapacity: {
+    type: Number,
+    required: true,
+  },
+  coursesList: {
+    type: Array,
+    required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    required: true,
+  },
+}
+```
+
+- **Curso - módulo:** `course`
 ```js
 {
   // Generado automáticamente por la BD
@@ -184,37 +222,3 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   },
 }
 ```  
-- **Artículo:** `article`
-Los artículos son los medios para contar quienes somos. 
-
-```js
-{
-  id: {
-    type: ObjectId,
-    required: true,
-  },
-  tittle: {
-    type: String,
-    required: true,
-  },
-  description: {
-    type: String,
-    required: true,
-  },
-  author: {
-    type: String,
-  },
-  status: {
-    type: Boolean,
-    required: true,
-    default: true
-  },
-  created_at: {
-    type: Datetime,
-    required: true,
-  },
-  modified_at: {
-    type: Datetime,
-    required: true,
-  },
-}
