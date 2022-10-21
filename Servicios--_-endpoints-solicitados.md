@@ -1,10 +1,10 @@
 ## Formas de ingreso de datos en las peticiones
 
-Forma | Palabra clave | Ubicación en la petición `request`| Acceso en el código | Ejemplo
--- | -- | -- | -- | --
-Parámetro - Segmento | param | Va después del último slash `/param` | `req.param` | `{{url}}/api/users/id`
-Consulta | query | Va después `?`. Más de uno, con `&` | `req.query` | `{{url}}/api/users?numberDocument=124578&status=true`
-Cuerpo de la petición | body | JSON que se manda con la petición | `req.body`
+Forma | Ubicación en la petición `request`| Acceso en el código | Ejemplo
+-- | -- | -- | -- 
+Parámetro - Segmento | Va después del último slash `/param` | `req.param` | `{{url}}/api/users/id`
+Consulta | Va después `?`. Más de uno, con `&` | `req.query` | `{{url}}/api/users?numberDocument=124578&status=true`
+Cuerpo de la petición | JSON que se manda con la petición | `req.body`
 
 ---
 
