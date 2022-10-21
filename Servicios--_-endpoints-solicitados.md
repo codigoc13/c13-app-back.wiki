@@ -2,7 +2,7 @@
 Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
 
 ### Artículos `/api/articles`
-Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
@@ -22,7 +22,7 @@ deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
 ---
 
 ### Usuarios `api/users`
-Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
 getUsersByRole | Lista los usuarios por rol de forma paginada _(10 registros por defecto)_ | `/role` | GET | `role` | `from=0` `lot=10`
@@ -34,11 +34,23 @@ addUser | Crea un usuario | `/` | POST | | | `bodyAddOrUpdateUser` |
 updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `bodyAddOrUpdateUser` |
 deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
 
+```json
+{
+  "bodyAddOrUpdateUser": {
+    "fullName": "Nombres y apellidos",
+    "description": "Una descripción",
+    "userId": "Un id válido Mongo de usuario "
+  }
+}
+```
+---
+
+
 ### Carreras `career`  
 ```
 /api/careers
 ```
-Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
