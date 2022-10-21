@@ -2,9 +2,10 @@
 Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
 
 ### Artículos `/api/articles`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
 addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
 updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
@@ -22,7 +23,7 @@ deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
 ---
 
 ### Usuarios `/api/users`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
 getDeletedUsers | Lista los usuarios borrados _(10 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=10`
@@ -78,6 +79,7 @@ updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOr
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCourses | Lista los cursos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getDeletedCourses | Lista los cursos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 getCoursesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
 getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
 addCourse| Crea un curso | `/` | POST | | | `bodyAddOrUpdateCourse` | 
@@ -103,6 +105,7 @@ deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getDeletedCareers | Lista las carreras borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
 addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
 updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
