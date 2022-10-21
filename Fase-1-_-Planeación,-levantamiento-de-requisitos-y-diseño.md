@@ -12,7 +12,7 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
 
 ### Lógica del negocio
 - Los usuarios públicos pueden ver noticias generales y artículos en la página web, estos no tienen rol.
-- Existirán 2 roles: 'ADMIN_ROLE', 'STUDENT_ROLE' _*por confirmar
+- Existirán 2 roles: 'ADMIN_ROLE', 'STUDENT_ROLE' _*por confirmar_
 - Los usuarios (STUDENT_ROLE) pueden:
   - Hacer login en la app 
   - Visualizar la ruta en la que se encuentran y los módulos de esta.
