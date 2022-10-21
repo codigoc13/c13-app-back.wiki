@@ -9,7 +9,7 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 3 | getUsersByRole | Lista los usuarios por rol de forma paginada _(10 registros por defecto)_ | `/role` | GET | `role` | `from=0` `lot=10`
 4 | getUsersByCareer | Lista los usuarios por carrera de forma paginada _(10 registros por defecto)_ | `/career` | GET | `career` | `from=0` `lot=10`
 5 | getUsersByCourse | Lista los usuarios por curso de forma paginada _(10 registros por defecto)_ | `/course` | GET | `course` | `from=0` `lot=10`
-6 | getCurrentUser | Obtiene el usuario logueado | `/userLogged` | GET |
+6 | getCurrentUser | Obtiene el usuario logueado | `/logged` | GET |
 7 | getUserById | Obtiene un usuario por id | `/id` | GET | `id`
 8 | getUserByDocument | Obtiene un usuario por número de documento | `/docNum` | GET | `docNum`
 9 | addUser | Crea un usuario | `/` | POST | | | `bodyAddOrUpdateUser` | 
