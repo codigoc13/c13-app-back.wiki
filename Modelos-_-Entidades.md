@@ -128,6 +128,38 @@ Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozi
 ```
 ---
 
+### Curso `course`
+```js
+{
+  name: {
+    type: String,
+    required: true,
+  },
+  listCareer: {
+    type: Array, // Lista de objectid career
+    required: true,
+  },
+  // Duración semanas
+  duration: {
+    type: Number,
+    required: true,
+  },
+  status: {
+    type: Boolean,
+    default: true
+  },
+  created_at: {
+    type: Datetime,
+    default: now()
+  },
+  modified_at: {
+    type: Datetime,
+    default: now()
+  },
+}
+```  
+---
+
 ### Carrera `career`  
 ```js
 {
@@ -169,40 +201,3 @@ Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozi
   },
 }
 ```
----
-
-### Curso `course`
-```js
-{
-  // Generado automáticamente por la BD
-  id: {
-    type: ObjectId,
-    required: true,
-  },
-  name: {
-    type: String,
-    required: true,
-  },
-  listCareer: {
-    type: Array, // Lista de objectid career
-    required: true,
-  },
-  // Duración semanas
-  duration: {
-    type: Number,
-    required: true,
-  },
-  status: {
-    type: Boolean,
-    default: true
-  },
-  created_at: {
-    type: Datetime,
-    default: now()
-  },
-  modified_at: {
-    type: Datetime,
-    default: now()
-  },
-}
-```  
