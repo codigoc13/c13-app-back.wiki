@@ -11,7 +11,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
 ### Lógica del negocio
-Ver [la lógica del negocio](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio)
+Ver la [lógica del negocio](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio)
 
 
 ### Servicios - endpoints
