@@ -29,7 +29,7 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
 - Los cursos tienen una lista de carreras a las que pertenecen
 - _*La eliminación de los documentos será en modo soft delete_
 
-### Servicios
+### Servicios - endpoints
 Ver [servicios - endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints-solicitados)
 
 ### Criterios de aceptación
