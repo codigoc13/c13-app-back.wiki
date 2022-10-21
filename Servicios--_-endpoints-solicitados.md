@@ -1,27 +1,6 @@
 # Servicios - endpoints
 Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
 
-### Artículos `/api/articles`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
-getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
-getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
-addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
-updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
-deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
-
-```json
-{
-  "bodyAddOrUpdateArticle": {
-    "title": "Un título",
-    "description": "Una descripción",
-    "userId": "Un id válido Mongo de usuario"
-  }
-}
-```
----
-
 ### Usuarios `/api/users`
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | --
@@ -48,6 +27,27 @@ deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
     "address": "Cr 11 36 22 - Medellín",
     "avatar_url": "Una url de una imagen", // Por validar
     "role": "STUDENT_ROLE"
+  }
+}
+```
+---
+
+### Artículos `/api/articles`
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
+getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
+addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
+updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
+deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
+
+```json
+{
+  "bodyAddOrUpdateArticle": {
+    "title": "Un título",
+    "description": "Una descripción",
+    "userId": "Un id válido Mongo de usuario"
   }
 }
 ```
