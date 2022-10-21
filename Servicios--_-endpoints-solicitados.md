@@ -12,13 +12,13 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 6 | getCurrentUser | Obtiene el usuario logueado | `/logged` | GET |
 7 | getUserById | Obtiene un usuario por id | `/id` | GET | `id`
 8 | getUserByDocument | Obtiene un usuario por número de documento | `/docNum` | GET | `docNum`
-9 | addUser | Crea un usuario | `/` | POST | | | `bodyAddOrUpdateUser` | 
-10 | updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `bodyAddOrUpdateUser` |
+9 | addUser | Crea un usuario | `/` | POST | | | `user` | 
+10 | updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `user` |
 11 | deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
 
 ```json
 {
-  "bodyAddOrUpdateUser": {
+  "user": {
     "fullName": "Nombres y apellidos",
     "typeDocument": "C.C",
     "documentNumber": "123456789",
