@@ -1,19 +1,21 @@
-- Los usuarios públicos pueden ver noticias generales y artículos en la página web, estos no tienen rol.
-- Existirán 2 roles: 'ADMIN_ROLE', 'STUDENT_ROLE' _*por confirmar_
-- Los usuarios (STUDENT_ROLE) pueden:
+- Los usuarios públicos _(sin rol)_ pueden:
+  - Ver las noticias 
+  - Ver los artículos
+- Los usuarios estudiantes _(STUDENT_ROLE)_ pueden:
+  - Hacer todo lo de los usuarios públicos
   - Hacer login en la app 
-  - Visualizar la ruta en la que se encuentran y los módulos de esta
-  - Modificar algunos de sus datos
-- Los usuarios administradores pueden:
+  - Hacer logout en la app
+  - Visualizar la ruta académica en la que se encuentran 
+  - Visualizar los módulos de la ruta académica en la que se encuentran
+  - Modificar algunos de sus datos (Todos excepto nombre, tipo de documento y número de documento)
+- Los usuarios administradores _(ADMIN_ROLE)_ pueden:
+  - Hacer todo lo de los usuarios estudiantes
   - Hacer login en la app
+  - Hacer logout en la app
   - Gestionar (CRUD) usuarios (STUDENT_ROLE) 
   - Gestionar (CRUD) usuarios administrativos (ADMIN_ROLE)
   - Gestionar (CRUD) noticias
   - Gestionar (CRUD) artículos
   - Gestionar (CRUD) carreras
   - Gestionar (CRUD) módulos
-- Las carreras tienen una lista de cursos
-- Los cursos tienen una lista de carreras a las que pertenecen
-- Las noticias tienen un autor
-- Los artículos pueden tener un autor
 - _*La eliminación de los documentos será en modo soft delete_
