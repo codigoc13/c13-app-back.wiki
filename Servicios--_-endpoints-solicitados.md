@@ -12,7 +12,7 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 5 | getUsersByCourse | Lista los usuarios por curso | `/course` | GET | `course` | `from=0` `lot=10`
 6 | getCurrentUser | Obtiene el usuario logueado | `/logged` | GET |
 7 | getUserById | Obtiene un usuario por id | `/id` | GET | `id`
-8 | getUserByDocument | Obtiene un usuario por número de documento | `/docNum` | GET | `docNum`
+8 | getUserByDocNum | Obtiene un usuario por número de documento | `/docNum` | GET | `docNum`
 9 | addUser | Crea un usuario | `/` | POST | | | `user` | 
 10 | updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `user` |
 11 | deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
