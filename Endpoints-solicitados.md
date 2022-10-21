@@ -1,29 +1,34 @@
 ## Endpoints solicitados por el frontend
 
 Carreras - `career`
-- getAllCareers
-- getCareerById/id
-- addCareer
-- addCourses
-- updateCareer/id
-- deleteCareer/id
+Endpoint | Ruta | Verbo
+-- | -- | --
+getCareers | `/api/careers/` | GET
+getCareerById | `/api/careers/id` | GET
+addCareer | `/api/careers/` | POST
+updateCareer| `/api/careers/id` | PUT
+deleteCareer | `/api/careers/id` | DELETE
 
 Noticias - `novelty`
-- getAllNews
-- getNewById/id
-- addNew
-- updateNew/id
-- deleteNew/id
+Endpoint | Ruta | Verbo
+-- | -- | --
+getNovelties | `/api/novelties/` | GET
+getNoveltyById | `/api/novelties/id` | GET
+addNovelty | `/api/novelties/` | POST
+updateNovelty | `/api/novelties/id` | PUT
+deleteNovelty | `/api/novelties/id` | DELETE
 
 Usuarios - `user`
-- getUsers
-- getCurrentUser
-- getUserByRole
-- getUserByDocument
-- getUserByStatus
-- addUser
-- updateUser
-- deleteUser
+Endpoint | Ruta | Verbo
+-- | -- | --
+getUsers | `/api/users/` | GET
+getCurrentUser | `/api/users/id` | GET
+getUsersByRole | `/api/users?role='role'` | GET
+getUserByDocument | `/api/user?document='documentNumber'` | GET
+getUsersByStatus | `/api/users?status='status'` | GET
+addUser | `/api/users/` | POST
+updateUser | `/api/users/id` | PUT
+deleteUser | `/api/novelties/id` | DELETE
 
 Cursos - `course`
 - getAllCourses
