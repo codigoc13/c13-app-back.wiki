@@ -1,7 +1,4 @@
-## Se listan los modelos - entidades y sus características
 **Importante:** Todos los **modelos - entidades** tienen el campo `id` tipo _ObjectId_ generado por defecto por la librería que se usará, [Mongoose](https://mongoosejs.com/).
-
----
 
 ### Artículo `article`  
 Los artículos son los medios para contar quiénes somos. 
