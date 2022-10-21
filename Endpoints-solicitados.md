@@ -1,13 +1,22 @@
 ## Endpoints solicitados por el frontend
 
-Carreras - `career`
-Endpoint | Ruta | Verbo
--- | -- | --
-getCareers | `/api/careers/` | GET
-getCareerById | `/api/careers/id` | GET
-addCareer | `/api/careers/` | POST
-updateCareer| `/api/careers/id` | PUT
-deleteCareer | `/api/careers/id` | DELETE
+### Formas de ingreso de datos en las peticiones
+- **Parámetro - Segmento:** Va después del último slash '/'. `req.param`
+- **Consulta:** Va después del signo de interrogación '?'. Si va más de uno se divide con andpersand '&'. `req.query`
+- **Cuerpo de la petición:** JSON que se manda con la petición. `req.body`
+
+Carreras - `career`  
+Ruta raíz
+```
+/api/careers
+```
+Servicio | Ruta | Verbo | Parámetro | Consulta | Cuerpo
+-- | -- | -- | -- | -- | -- 
+getCareers | `/` | GET | 
+getCareerById | `/id` | GET | `id` | 
+addCareer | `/` | POST | | | `career={}`
+updateCareer| `/id` | PUT | `id` | |
+deleteCareer | `/id` | DELETE | `id` | |
 
 Noticias - `novelty`
 Endpoint | Ruta | Verbo
