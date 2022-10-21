@@ -1,5 +1,3 @@
-## Se listan los equipos, sus integrantes y proyectos
-
 Equipo | Nombre | Repositorio
 --|--|--
 Aqua | *Jordan Rendón | [c13-app-back-Aqua](https://github.com/JordanRendon/c13-app-back-Aqua)
