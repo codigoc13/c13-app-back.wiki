@@ -30,7 +30,7 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
 - _*La eliminación de los documentos será en modo soft delete_
 
 ### Servicios
-Ver [endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Endpoints-solicitados)
+Ver [servicios - endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Servicios---endpoints-solicitados)
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
