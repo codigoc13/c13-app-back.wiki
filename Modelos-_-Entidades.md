@@ -22,9 +22,14 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: String,
     required: true,
   },
-  author: {
-    type: String,
+  userId: { //autor
+    type: ObjectId,
     required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
   },
   created_at: {
     type: Datetime,
@@ -71,6 +76,11 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   coursesList: {
     type: Array,
     required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
   },
   created_at: {
     type: Datetime,
@@ -125,6 +135,7 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   status: {
     type: Boolean,
     required: true,
+    default: true
   },
   created_at: {
     type: Datetime,
@@ -158,6 +169,11 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: Number,
     required: true,
   },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
+  },
   created_at: {
     type: Datetime,
     required: true,
@@ -187,6 +203,11 @@ Los artículos son los medios para contar quienes somos.
   },
   author: {
     type: String,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
   },
   created_at: {
     type: Datetime,
