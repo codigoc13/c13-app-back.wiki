@@ -15,7 +15,7 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
 - Existirán 2 roles: 'ADMIN_ROLE', 'STUDENT_ROLE' _*por confirmar_
 - Los usuarios (STUDENT_ROLE) pueden:
   - Hacer login en la app 
-  - Visualizar la ruta en la que se encuentran y los módulos de esta.
+  - Visualizar la ruta en la que se encuentran y los módulos de esta
   - Modificar algunos de sus datos
 - Los usuarios administradores pueden:
   - Hacer login en la app
