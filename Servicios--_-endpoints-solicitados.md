@@ -10,7 +10,31 @@ Cuerpo de la petición | JSON que se manda con la petición | `req.body` | `{"na
 
 ## Servicios - endpoints
 
-### Carreras - `career`  
+### Artículos `articles`
+```
+/api/aticles
+```
+Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
+addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
+updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
+deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
+
+```json
+{
+  "bodyAddOrUpdateArticle": {
+    "title": "Un título",
+    "description": "Una descripción",
+    "userId": "Un id válido Mongo de usuario "
+  }
+}
+```
+
+---
+
+### Carreras `career`  
 ```
 /api/careers
 ```
@@ -21,6 +45,7 @@ getCareerById | Obtiene una carrera por id | `/id` | GET | `id` |
 addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
 updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
 deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
+
 ```json
 {
   "bodyAddOrUpdateCareer": {
@@ -73,9 +98,3 @@ Cursos - `course`
 - updateCourse/id
 - deleteCourse/id
 
-Artículos - `articles`
-- getAllArticles
-- getArticleById/id
-- addArticle
-- updateArticle/id
-- deleteArticle/id
