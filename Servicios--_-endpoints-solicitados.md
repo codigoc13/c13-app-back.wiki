@@ -76,7 +76,7 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 ---
 
 ### Cursos `/api/courses`  
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | -- | --
 1 | getCourses | Lista los cursos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 2 | getDeletedCourses | Lista los cursos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
@@ -102,7 +102,7 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 ---
 
 ### Carreras `/api/careers`  
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | -- | --
 1 | getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 2 | getDeletedCareers | Lista las carreras borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
