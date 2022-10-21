@@ -3,14 +3,14 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 ### Enunciado
 
-- [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos) _*por confirmar con los participantes_
+- [Conformación de equipos - development teams](https://github.com/codigoc13/pi-c13-back/wiki/Conformaci%C3%B3n-de-equipos)
 
 - Se usará GitHub como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective. _La consulta de las diferentes herramientas que GitHub tiene para esto, es punto a evaluar estipulado en las rúbricas de evaluación._
 
 ### Modelos - Entidades
 Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
 
-### Lógica del negocio _*por escuchar propuestas de los participantes_
+### Lógica del negocio
 - Los usuarios públicos pueden ver noticias generales y artículos en la página web, estos no tienen rol.
 - Existirán 2 roles: 'ADMIN_ROLE', 'STUDENT_ROLE' _*por confirmar
 - Los usuarios (STUDENT_ROLE) pueden:
@@ -29,7 +29,7 @@ Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos
 - Los cursos tienen una lista de carreras a las que pertenecen
 - _*La eliminación de los documentos será en modo soft delete_
 
-### Endpoints solicitados _- *por completar con los participantes_
+### Endpoints solicitados
 Ver [endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Endpoints-solicitados)
 
 ### Criterios de aceptación
@@ -46,7 +46,7 @@ Ver [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 
 
 #### Resumen de criterios de evaluación
 
-Ponderado | Alcance | Emplear los conocimientos adquiridos en el módulo Node JS para crear un diseño de interacción entre los principales nodos de una arquitectura modelo - vista - controlador para planear el funcionamiento y la lógica del negocio del API - REST back de C13 App.
+Ponderado | Alcance / Criterio | Emplear los conocimientos adquiridos en el módulo Node JS para crear un diseño de interacción entre los principales nodos de una arquitectura modelo - vista - controlador para planear el funcionamiento y la lógica del negocio del API - REST back de C13 App.
 -- | -- | --
 30% | C1 | Inferir y esquematizar los diferentes nodos (entidades - modelos, controladores y rutas) necesarios para la correcta implementación del proyecto según las entidades - modelos planteados y los endpoints solicitados.
 30% | C2 | Diseñar y trazar la interacción entre los diferentes nodos (entidades - modelos, controladores y rutas) que cumpla eficazmente con la lógica del negocio del proyecto propuesto.
