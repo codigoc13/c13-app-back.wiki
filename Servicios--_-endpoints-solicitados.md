@@ -9,13 +9,13 @@ Carreras - `career`
 ```
 /api/careers
 ```
-Servicio | Ruta | Verbo | Parámetro | Consulta | Cuerpo
--- | -- | -- | -- | -- | -- 
-getCareers | `/` | GET | 
-getCareerById | `/id` | GET | `id` | 
-addCareer | `/` | POST | | | 
-updateCareer| `/id` | PUT | `id` | |
-deleteCareer | `/id` | DELETE | `id` | |
+Servicio | Observación |Ruta | Verbo | Parámetro | Consulta | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getCareers | Lista página de carreras | `/` | GET | | `from=0` `lot=5`
+getCareerById || `/id` | GET | `id` | 
+addCareer || `/` | POST | | | 
+updateCareer|| `/id` | PUT | `id` | |
+deleteCareer || `/id` | DELETE | `id` | |
 
 Cuerpo - add Career
 ```js
