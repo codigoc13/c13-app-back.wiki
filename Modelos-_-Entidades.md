@@ -10,7 +10,7 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     type: ObjectId,
     required: true,
   },
-  tittle: {
+  title: {
     type: String,
     required: true,
   },
