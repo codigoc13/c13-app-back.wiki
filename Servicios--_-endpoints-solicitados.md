@@ -104,10 +104,13 @@ deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
 ```json
 {
   "bodyAddOrUpdateCourse": {
-    "title": "Un título",
-    "description": "Una descripción",
-    "imgUrl": "Una URL de una imagen", // confirmar
-    "userId": "El id del usuario creador"
+    "name": "Un nombre",
+    "description": [
+      {
+        "id": "Un id válido Mongo de usuario"
+      }
+    ],
+    "duration": 3
   }
 }
 ```
