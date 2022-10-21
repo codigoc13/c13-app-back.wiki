@@ -3,7 +3,7 @@
 - **Consulta:** Va después del signo de interrogación '?'. Si va más de uno se divide con andpersand '&'. `req.query`
 - **Cuerpo de la petición:** JSON que se manda con la petición. `req.body`
 
-### Servicios
+### Servicios - endpoints
 
 Carreras - `career`  
 ```
