@@ -3,7 +3,7 @@
 
 ---
 
-### **Artículo** `article`  
+### Artículo `article`  
 Los artículos son los medios para contar quiénes somos. 
 
 ```js
@@ -21,22 +21,21 @@ Los artículos son los medios para contar quiénes somos.
   },
   status: {
     type: Boolean,
-    required: true,
     default: true
   },
   created_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
   modified_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
 }
 ```
 ---
 
-### **Usuario** `user`  
+### Usuario `user`  
 ```js
 {
   fullname: {
@@ -78,30 +77,24 @@ Los artículos son los medios para contar quiénes somos.
   },
   status: {
     type: Boolean,
-    required: true,
     default: true
   },
   created_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
   modified_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
 }
 ```
+---
 
-- **Noticia:** `novelty`  
-Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje JS.
+### Noticia `novelty`  
+Se le asignará este nombre ya que la palabra [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) es reservada en el lenguaje `JS`.
 ```js
-// novelty
 {
-  // id generado automáticamente por la BD
-  id: { 
-    type: ObjectId,
-    required: true,
-  },
   title: {
     type: String,
     required: true,
@@ -120,41 +113,33 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   },
   status: {
     type: Boolean,
-    required: true,
     default: true
   },
   created_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
   modified_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
 }
 
 ```
+---
 
-- **Carrera:** `career `  
+### Carrera `career`  
 ```js
-// career
 {
-  // Generado automáticamente por la BD
-  id: {
-    type: ObjectId,
-    required: true,
-  },
   name: {
     type: String,
     required: true,
   },
-  // cohorte
   cohort: {
     type: String,
     required: true,
   },
-  // Por semana
-  duration: {
+  duration: { // Por semana
     type: Number,
     required: true,
   },
@@ -167,26 +152,26 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
     required: true,
   },
   coursesList: {
-    type: Array,
+    type: Array, // Lista de objectId de cursos
     required: true,
   },
   status: {
     type: Boolean,
-    required: true,
     default: true
   },
   created_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
   modified_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
 }
 ```
+---
 
-- **Curso - módulo:** `course`
+### Curso `course`
 ```js
 {
   // Generado automáticamente por la BD
@@ -209,16 +194,15 @@ Se le asignará este nombre ya que la palabra _new_ es reservada en el lenguaje 
   },
   status: {
     type: Boolean,
-    required: true,
     default: true
   },
   created_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
   modified_at: {
     type: Datetime,
-    required: true,
+    default: now()
   },
 }
 ```  
