@@ -15,8 +15,7 @@ getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | 
 getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
 addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
 updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
-deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` | |
-
+deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 ```json
 {
   "bodyAddOrUpdateCareer": {
@@ -35,10 +34,20 @@ deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` | |
 Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
-getNoveltyById | `/api/novelties/id` | GET
-addNovelty | `/api/novelties/` | POST
-updateNovelty | `/api/novelties/id` | PUT
-deleteNovelty | `/api/novelties/id` | DELETE
+getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
+addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
+updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
+deleteNovelty | Elimina una carrera por id | `/id` | DELETE | `id`
+
+
+```json
+{
+  "bodyAddOrUpdateNovelty": {
+  
+  }
+}
+```
+
 
 Usuarios - `user`
 Endpoint | Ruta | Verbo
