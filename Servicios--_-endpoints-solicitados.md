@@ -1,11 +1,11 @@
-### Formas de ingreso de datos en las peticiones
+## Formas de ingreso de datos en las peticiones
 - **Parámetro - Segmento:** Va después del último slash '/'. `req.param`
 - **Consulta:** Va después del signo de interrogación '?'. Si va más de uno se divide con andpersand '&'. `req.query`
 - **Cuerpo de la petición:** JSON que se manda con la petición. `req.body`
 
-### Servicios - endpoints
+## Servicios - endpoints
 
-Carreras - `career`  
+### Carreras - `career`  
 ```
 /api/careers
 ```
@@ -26,17 +26,15 @@ deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` | |
     "userId": "El id del usuario creador"
   }
 }
-
-
-
-
-
 ```
 
-Noticias - `novelty`
-Endpoint | Ruta | Verbo
--- | -- | --
-getNovelties | `/api/novelties/` | GET
+### Noticias - `novelty`
+```
+/api/novelties/
+```
+Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
 getNoveltyById | `/api/novelties/id` | GET
 addNovelty | `/api/novelties/` | POST
 updateNovelty | `/api/novelties/id` | PUT
