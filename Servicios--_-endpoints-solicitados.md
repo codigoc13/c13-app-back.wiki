@@ -38,8 +38,13 @@ deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
 {
   "bodyAddOrUpdateUser": {
     "fullName": "Nombres y apellidos",
-    "description": "Una descripción",
-    "userId": "Un id válido Mongo de usuario "
+    "typeDocument": "C.C",
+    "documentNumber": "123456789",
+    "email": "uncorreovalido@gmail.com",
+    "username": "apodo o nickname",
+    "address": "Cr 11 36 22 - Medellín",
+    "avatar_url": "Una url de una imagen", // Por validar
+    "role": "STUDENT_ROLE",
   }
 }
 ```
