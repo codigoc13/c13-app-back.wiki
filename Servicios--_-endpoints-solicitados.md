@@ -33,14 +33,14 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 ---
 
 ### Artículos `/api/articles`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
-getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
-getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
-addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
-updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
-deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | -- | --
+1 | getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
+4 | addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
+5 | updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
+6 | deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
 
 ```json
 {
@@ -54,14 +54,14 @@ deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
 ---
 
 ### Noticias - `/api/novelties`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
-getDeletedNovelties | Lista las noticias borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
-getNoveltiesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
-getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
-addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
-updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | -- | --
+1 | getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedNovelties | Lista las noticias borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getNoveltiesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
+4 | getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
+5 | addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
+6 | updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
 
 ```json
 {
@@ -76,15 +76,15 @@ updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOr
 ---
 
 ### Cursos `/api/courses`  
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getCourses | Lista los cursos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
-getDeletedCourses | Lista los cursos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
-getCoursesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
-getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
-addCourse| Crea un curso | `/` | POST | | | `bodyAddOrUpdateCourse` | 
-updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCourse` |
-deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | -- | --
+1 | getCourses | Lista los cursos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedCourses | Lista los cursos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getCoursesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
+4 | getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
+5 | addCourse| Crea un curso | `/` | POST | | | `bodyAddOrUpdateCourse` | 
+6 | updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCourse` |
+7 | deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
 
 ```json
 {
@@ -102,14 +102,14 @@ deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
 ---
 
 ### Carreras `/api/careers`  
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
-getDeletedCareers | Lista las carreras borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
-getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
-addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
-updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
-deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
+N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | -- | --
+1 | getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedCareers | Lista las carreras borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
+4 | addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
+5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
+6 | deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 
 ```json
 {
@@ -128,5 +128,3 @@ deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 }
 ```
 ---
-
-
