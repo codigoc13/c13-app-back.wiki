@@ -184,6 +184,10 @@ Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozi
     type: Array, // Lista de objectId de cursos
     required: true,
   },
+  usersList: {
+    type: Array, // Lista de objectId de usuarios
+    required: true,
+  },
   status: {
     type: Boolean,
     default: true
