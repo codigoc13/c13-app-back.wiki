@@ -9,7 +9,7 @@ Carreras - `career`
 ```
 /api/careers
 ```
-Servicio | Observación |Ruta | Verbo | Parámetro | Consulta | Cuerpo
+Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCareers | Lista página de carreras | `/` | GET | | `from=0` `lot=5`
 getCareerById || `/id` | GET | `id` | 
