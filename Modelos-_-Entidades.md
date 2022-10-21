@@ -92,7 +92,7 @@ Los artículos son los medios para contar quiénes somos.
 ---
 
 ### Noticia `novelty`  
-Se le asignará este nombre ya que la palabra [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) es reservada en el lenguaje `JS`.
+Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) es reservada en el lenguaje `JS`.
 ```js
 {
   title: {
