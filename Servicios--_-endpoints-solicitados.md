@@ -19,7 +19,38 @@ deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` | |
 
 Cuerpo - add Career
 ```js
-{}
+{
+  "tit"
+}
+
+title: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+  imgUrl: {
+    type: String,
+    required: true,
+  },
+  userId: { //autor
+    type: ObjectId,
+    required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true
+  },
+  created_at: {
+    type: Datetime,
+    required: true,
+  },
+  modified_at: {
+    type: Datetime,
+    re
 ```
 
 Noticias - `novelty`
