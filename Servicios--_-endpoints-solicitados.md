@@ -11,11 +11,11 @@ Carreras - `career`
 ```
 Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
-getCareers | Lista las carreras de forma paginada - por defecto 5 registros | `/` | GET | | `from=0` `lot=5`
-getCareerById || `/id` | GET | `id` | 
-addCareer || `/` | POST | | | 
-updateCareer|| `/id` | PUT | `id` | |
-deleteCareer || `/id` | DELETE | `id` | |
+getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
+addCareer | Crea una carrera | `/` | POST | | | 
+updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | |
+deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` | |
 
 Cuerpo - add Career
 ```js
