@@ -1,37 +1,5 @@
 **Importante:** Todos los **modelos - entidades** tienen el campo `id` tipo _ObjectId_ generado por defecto por la librería que se usará, [Mongoose](https://mongoosejs.com/).
 
-### Artículo `article`  
-Los artículos son los medios para contar quiénes somos. 
-
-```js
-{
-  tittle: {
-    type: String,
-    required: true,
-  },
-  description: {
-    type: String,
-    required: true,
-  },
-  userId: {
-    type: ObjectId,
-  },
-  status: {
-    type: Boolean,
-    default: true
-  },
-  created_at: {
-    type: Datetime,
-    default: now()
-  },
-  modified_at: {
-    type: Datetime,
-    default: now()
-  },
-}
-```
----
-
 ### Usuario `user`  
 ```js
 {
@@ -71,6 +39,38 @@ Los artículos son los medios para contar quiénes somos.
     type: String,
     required: true,
     enum: ['ADMIN_ROLE', 'STUDENT_USER']
+  },
+  status: {
+    type: Boolean,
+    default: true
+  },
+  created_at: {
+    type: Datetime,
+    default: now()
+  },
+  modified_at: {
+    type: Datetime,
+    default: now()
+  },
+}
+```
+---
+
+### Artículo `article`  
+Los artículos son los medios para contar quiénes somos. 
+
+```js
+{
+  tittle: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+  userId: {
+    type: ObjectId,
   },
   status: {
     type: Boolean,
