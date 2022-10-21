@@ -1,7 +1,12 @@
 ## Formas de ingreso de datos en las peticiones
-- **Parámetro - Segmento:** Va después del último slash '/'. `req.param`
-- **Consulta:** Va después del signo de interrogación '?'. Si va más de uno se divide con andpersand '&'. `req.query`
-- **Cuerpo de la petición:** JSON que se manda con la petición. `req.body`
+
+Forma | Palabra clave | Ubicación en la petición `request`| Acceso en el código | Ejemplo
+-- | -- | -- | -- | --
+Parámetro - Segmento | param | Va después del último slash `/param` | `req.param` | `{{url}}/api/users/id`
+Consulta | query | Va después del signo de interrogación `?`. Si va más de uno se divide con andpersand `&` | `req.query` | `{{url}}/api/users?numberDocument=124578`
+Cuerpo de la petición | body | JSON que se manda con la petición | `req.body`
+
+---
 
 ## Servicios - endpoints
 
