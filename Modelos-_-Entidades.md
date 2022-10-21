@@ -39,30 +39,29 @@ Los artículos son los medios para contar quiénes somos.
 ### **Usuario** `user`  
 ```js
 {
-  // Generado automáticamente por la BD
-  id: {
-    type: ObjectId,
-    required: true,
-  },
   fullname: {
-    type: String,
-    required: true,
-  },
-  documentNumber: {
     type: String,
     required: true,
   },
   typeDocument: {
     type: String,
     required: true,
+    enum: ['C.C', 'T.I', 'T.E']
+  },
+  documentNumber: {
+    type: String,
+    required: true,
+    unique: true
+  },
+  email: {
+    type: String,
+    required: true,
+    unique: true
   },
   username: {
     type: String,
     required: true,
-  },
-  role: {
-    type: String,
-    required: true,
+    unique: true
   },
   address: {
     type: String,
@@ -72,9 +71,10 @@ Los artículos son los medios para contar quiénes somos.
     type: String,
     required: true,
   },
-  email: {
+  role: {
     type: String,
     required: true,
+    enum: ['ADMIN_ROLE', 'STUDENT_USER']
   },
   status: {
     type: Boolean,
