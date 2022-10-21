@@ -87,7 +87,7 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 -- | -- | -- | -- | -- | -- | -- | --
 1 | getCourses | Lista los cursos | `/` | GET | | `from=0` `lot=5`
 2 | getDeletedCourses | Lista los cursos borrados | `/` | GET | | *`status=false` `from=0` `lot=5`
-3 | getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
+3 | getCourseById | Obtiene un curso por id | `/id` | GET | `id` |
 4 | addCourse| Crea un curso | `/` | POST | | | `course` | 
 5 | updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `course` |
 6 | deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
@@ -117,6 +117,7 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 3 | getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
 4 | addCareer | Crea una carrera | `/` | POST | | | `career` | 
 5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `career` |
+5 | addUsersToCareerById | Agrega usuarios a una carrera por id | `/id` | PATCH | `id` | | `career` |
 6 | deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 5 unidades por defecto_
