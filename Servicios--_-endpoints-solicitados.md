@@ -13,19 +13,23 @@ Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
-addCareer | Crea una carrera | `/` | POST | | | `bodyAddCareer` | 
-updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | |
+addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
+updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
 deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` | |
 
 ```json
 {
-  "bodyAddCareer": {
+  "bodyAddOrUpdateCareer": {
     "title": "Un título",
     "description": "Una descripción",
     "imgUrl": "Una URL de una imagen", // confirmar
     "userId": "El id del usuario creador"
   }
 }
+
+
+
+
 
 ```
 
