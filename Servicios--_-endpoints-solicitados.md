@@ -53,14 +53,14 @@ deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
 ---
 
 ### Noticias - `/api/novelties`
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
+getDeletedNovelties | Lista las noticias borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 getNoveltiesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
 getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
 addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
 updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
-deleteNovelty | Elimina una carrera por id | `/id` | DELETE | `id`
 
 ```json
 {
