@@ -38,7 +38,7 @@ Los artículos son los medios para contar quiénes somos.
 ### Usuario `user`  
 ```js
 {
-  fullname: {
+  fullName: {
     type: String,
     required: true,
   },
