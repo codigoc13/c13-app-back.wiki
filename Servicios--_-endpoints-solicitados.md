@@ -11,7 +11,7 @@ Carreras - `career`
 ```
 Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
-getCareers | Lista página de carreras | `/` | GET | | `from=0` `lot=5`
+getCareers | Lista las carreras de forma paginada - por defecto 5 registros | `/` | GET | | `from=0` `lot=5`
 getCareerById || `/id` | GET | `id` | 
 addCareer || `/` | POST | | | 
 updateCareer|| `/id` | PUT | `id` | |
