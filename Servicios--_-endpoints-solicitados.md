@@ -2,19 +2,22 @@
 Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
 
 ### Usuarios `/api/users`
+
 N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | -- | --
-1 | getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
-2 | getDeletedUsers | Lista los usuarios borrados _(10 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=10`
-3 | getUsersByRole | Lista los usuarios por rol de forma paginada _(10 registros por defecto)_ | `/role` | GET | `role` | `from=0` `lot=10`
-4 | getUsersByCareer | Lista los usuarios por carrera de forma paginada _(10 registros por defecto)_ | `/career` | GET | `career` | `from=0` `lot=10`
-5 | getUsersByCourse | Lista los usuarios por curso de forma paginada _(10 registros por defecto)_ | `/course` | GET | `course` | `from=0` `lot=10`
+1 | getUsers | Lista los usuarios | `/` | GET | | `from=0` `lot=10`
+2 | getDeletedUsers | Lista los usuarios borrados | `/` | GET | | *`status=false` `from=0` `lot=10`
+3 | getUsersByRole | Lista los usuarios por rol | `/role` | GET | `role` | `from=0` `lot=10`
+4 | getUsersByCareer | Lista los usuarios por carrera | `/career` | GET | `career` | `from=0` `lot=10`
+5 | getUsersByCourse | Lista los usuarios por curso | `/course` | GET | `course` | `from=0` `lot=10`
 6 | getCurrentUser | Obtiene el usuario logueado | `/logged` | GET |
 7 | getUserById | Obtiene un usuario por id | `/id` | GET | `id`
 8 | getUserByDocument | Obtiene un usuario por número de documento | `/docNum` | GET | `docNum`
 9 | addUser | Crea un usuario | `/` | POST | | | `user` | 
 10 | updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `user` |
 11 | deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
+
+_* Todas las listas son paginadas con 10 unidades por defecto_
 
 ```json
 {
@@ -33,14 +36,17 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 ---
 
 ### Artículos `/api/articles`
+
 N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | -- | --
-1 | getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
-2 | getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
+1 | getArticles| Lista los artículos | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedArticles | Lista los artículos borrados | `/` | GET | | *`status=false` `from=0` `lot=5`
 3 | getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
 4 | addArticle| Crea un artículo | `/` | POST | | | `article` | 
 5 | updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `article` |
 6 | deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
+
+_* Todas las listas son paginadas con 5 unidades por defecto_
 
 ```json
 {
@@ -62,6 +68,8 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 4 | getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
 5 | addNovelty | Crea una carrera | `/` | POST | | | `novelty` | 
 6 | updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `novelty` |
+
+_* Todas las listas son paginadas con 5 unidades por defecto_
 
 ```json
 {
@@ -85,6 +93,8 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 5 | addCourse| Crea un curso | `/` | POST | | | `course` | 
 6 | updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `course` |
 7 | deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
+
+_* Todas las listas son paginadas con 5 unidades por defecto_
 
 ```json
 {
@@ -110,6 +120,8 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 4 | addCareer | Crea una carrera | `/` | POST | | | `career` | 
 5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `career` |
 6 | deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
+
+_* Todas las listas son paginadas con 5 unidades por defecto_
 
 ```json
 {
