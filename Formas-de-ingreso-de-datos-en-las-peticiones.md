@@ -1,5 +1,3 @@
-## Cuadro resumen de las formas de ingreso de datos en las peticiones
-
 Forma | Ubicación en la petición `request`| Acceso en el código | Ejemplo
 -- | -- | -- | -- 
 Parámetro - Segmento | Va después del último `/` | `req.param` | `url/api/users/id`
