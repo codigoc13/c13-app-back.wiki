@@ -71,27 +71,6 @@ deleteNovelty | Elimina una carrera por id | `/id` | DELETE | `id`
 ```
 ---
 
-### Carreras `/api/careers`  
-Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
-getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
-addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
-updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
-deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
-
-```json
-{
-  "bodyAddOrUpdateCareer": {
-    "title": "Un título",
-    "description": "Una descripción",
-    "imgUrl": "Una URL de una imagen", // confirmar
-    "userId": "El id del usuario creador"
-  }
-}
-```
----
-
 ### Cursos `/api/courses`  
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
@@ -114,3 +93,33 @@ deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
   }
 }
 ```
+---
+
+### Carreras `/api/careers`  
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
+getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
+addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
+updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
+deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
+
+```json
+{
+  "bodyAddOrUpdateCourse": {
+    "name": "Un nombre",
+    "cohort": "Año cohorte y número",
+    "duration": 16,
+    "maxCapacity": 30,
+    "minCapacity": 15,
+    "coursesList": [
+      {
+        "id": "Un id válido Mongo de curso"
+      }
+    ]
+  }
+}
+```
+---
+
+
