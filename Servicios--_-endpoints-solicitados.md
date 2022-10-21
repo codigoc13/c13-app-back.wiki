@@ -38,13 +38,13 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 1 | getArticles| Lista los artículos de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 2 | getDeletedArticles | Lista los artículos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 3 | getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
-4 | addArticle| Crea un artículo | `/` | POST | | | `bodyAddOrUpdateArticle` | 
-5 | updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `bodyAddOrUpdateArticle` |
+4 | addArticle| Crea un artículo | `/` | POST | | | `article` | 
+5 | updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `article` |
 6 | deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
 
 ```json
 {
-  "bodyAddOrUpdateArticle": {
+  "article": {
     "title": "Un título",
     "description": "Una descripción",
     "userId": "Un id válido Mongo de usuario"
@@ -60,12 +60,12 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 2 | getDeletedNovelties | Lista las noticias borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 3 | getNoveltiesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
 4 | getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
-5 | addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
-6 | updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
+5 | addNovelty | Crea una carrera | `/` | POST | | | `novelty` | 
+6 | updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `novelty` |
 
 ```json
 {
-  "bodyAddOrUpdateNovelty": {
+  "novelty": {
     "title": "Un título",
     "description": "Una descripción",
     "imgUrl": "Una url de una imagen", // Por validar
@@ -82,13 +82,13 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 2 | getDeletedCourses | Lista los cursos borrados _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 3 | getCoursesByStatus | Lista los noticias por estatus de forma paginada _(10 registros por defecto)_ | `/status` | GET | `status` | `from=0` `lot=5`
 4 | getCourseById| Obtiene un curso por id | `/id` | GET | `id` | 
-5 | addCourse| Crea un curso | `/` | POST | | | `bodyAddOrUpdateCourse` | 
-6 | updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCourse` |
+5 | addCourse| Crea un curso | `/` | POST | | | `course` | 
+6 | updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `course` |
 7 | deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
 
 ```json
 {
-  "bodyAddOrUpdateCourse": {
+  "course": {
     "name": "Un nombre",
     "description": [
       {
@@ -107,13 +107,13 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 1 | getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
 2 | getDeletedCareers | Lista las carreras borradas _(5 registros por defecto)_ | `/` | GET | | *`status=false` `from=0` `lot=5`
 3 | getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
-4 | addCareer | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateCareer` | 
-5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateCareer` |
+4 | addCareer | Crea una carrera | `/` | POST | | | `career` | 
+5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `career` |
 6 | deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 
 ```json
 {
-  "bodyAddOrUpdateCourse": {
+  "career": {
     "name": "Un nombre",
     "cohort": "Año cohorte y número",
     "duration": 16,
