@@ -1,14 +1,13 @@
-# Se listan los modelos - entidades y sus características
+## Se listan los modelos - entidades y sus características
+**Importante:** Todos los **modelos - entidades** tienen el campo `id` tipo _ObjectId_ generado por defecto por la librería que se usará, [Mongoose](https://mongoosejs.com/).
 
-- **Artículo:** `article`  
-Los artículos son los medios para contar quienes somos. 
+---
+
+### **Artículo** `article`  
+Los artículos son los medios para contar quiénes somos. 
 
 ```js
 {
-  id: {
-    type: ObjectId,
-    required: true,
-  },
   tittle: {
     type: String,
     required: true,
@@ -35,8 +34,9 @@ Los artículos son los medios para contar quienes somos.
   },
 }
 ```
+---
 
-- **Usuario:** `user`  
+### **Usuario** `user`  
 ```js
 {
   // Generado automáticamente por la BD
