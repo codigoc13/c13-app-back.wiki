@@ -16,4 +16,4 @@ Cyan | Camila Torres | [c13-app-back-cyan](https://github.com/Panditax0902/c13-a
 Púrpura | *Marisol Murillo | [C13-app-back-purpura](https://github.com/MarisolMurillo/C13-app-back-purpura)
 Púrpura | Valentina Montoya | [C13-app-back-purpura](https://github.com/MarisolMurillo/C13-app-back-purpura)
 
-_Los participantes marcados con '*' son los líderes de su equipo_
+_Los participantes marcados con '*' son los líderes de su equipo._
