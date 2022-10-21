@@ -15,13 +15,13 @@ deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
   "bodyAddOrUpdateArticle": {
     "title": "Un título",
     "description": "Una descripción",
-    "userId": "Un id válido Mongo de usuario "
+    "userId": "Un id válido Mongo de usuario"
   }
 }
 ```
 ---
 
-### Usuarios `api/users`
+### Usuarios `/api/users`
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getUsers | Lista los usuarios de forma paginada _(10 registros por defecto)_ | `/` | GET | | `from=0` `lot=10`
@@ -41,20 +41,37 @@ deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
     "typeDocument": "C.C",
     "documentNumber": "123456789",
     "email": "uncorreovalido@gmail.com",
-    "username": "apodo o nickname",
+    "username": "Apodo o nickname",
     "address": "Cr 11 36 22 - Medellín",
     "avatar_url": "Una url de una imagen", // Por validar
-    "role": "STUDENT_ROLE",
+    "role": "STUDENT_ROLE"
   }
 }
 ```
 ---
 
+### Noticias - `/api/novelties`
+Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
+getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
+addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
+updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
+deleteNovelty | Elimina una carrera por id | `/id` | DELETE | `id`
 
-### Carreras `career`  
+```json
+{
+  "bodyAddOrUpdateNovelty": {
+    "title": "Un título",
+    "description": "Una descripción",
+    "imgUrl": "Una url de una imagen", // Por validar
+    "userId": "Un id válido Mongo de usuario"
+  }
+}
 ```
-/api/careers
-```
+---
+
+### Carreras `/api/careers`  
 Servicio | Acción |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | --
 getCareers | Lista las carreras de forma paginada _(5 registros por defecto)_ | `/` | GET | | `from=0` `lot=5`
@@ -73,27 +90,7 @@ deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
   }
 }
 ```
-
-### Noticias - `novelty`
-```
-/api/novelties/
-```
-Servicio | Observación |Ruta | Verbo | Parámetro | Consultas | Cuerpo
--- | -- | -- | -- | -- | -- | --
-getNovelties | Lista las noticias de forma paginada _(5 registros por defecto)_  | `/` | GET | | `from=0` `lot=5`
-getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
-addNovelty | Crea una carrera | `/` | POST | | | `bodyAddOrUpdateNovelty` | 
-updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `bodyAddOrUpdateNovelty` |
-deleteNovelty | Elimina una carrera por id | `/id` | DELETE | `id`
-
-
-```json
-{
-  "bodyAddOrUpdateNovelty": {
-  
-  }
-}
-```
+---
 
 Cursos - `course`
 - getAllCourses
