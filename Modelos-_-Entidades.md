@@ -17,8 +17,8 @@ Los artículos son los medios para contar quienes somos.
     type: String,
     required: true,
   },
-  author: {
-    type: String,
+  userId: {
+    type: ObjectId,
   },
   status: {
     type: Boolean,
