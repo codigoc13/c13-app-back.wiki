@@ -113,6 +113,19 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
   }
 }
 ```
+```json
+{
+  "returnedNovelty": {
+    "created_at": 123246543213,
+    "description": "Una descripción",
+    "id": "un id válido de Mongo",
+    "imgUrl": "La url de la imagen en cloudinary"
+    "modified_at": 456132465462,
+    "title": "Un título",
+    "userId": "Un id válido Mongo de usuario"
+  }
+}
+```
 ---
 
 ### Cursos `/api/courses`  
@@ -135,6 +148,16 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
     "duration": 3,
     "maxCapacity": 30,
     "minCapacity": 15
+  }
+}
+```
+```json
+{
+  "novelty": {
+    "title": "Un título",
+    "description": "Una descripción",
+    "imgUrl": "Una url de una imagen", // Por validar
+    "userId": "Un id válido Mongo de usuario"
   }
 }
 ```
@@ -192,5 +215,3 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
   ]
 }
 ```
-
----
