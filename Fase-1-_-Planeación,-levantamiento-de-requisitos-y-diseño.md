@@ -8,7 +8,11 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 - Se usará GitHub como herramienta de administración de proyecto, historias de usuario y la metodología ágil SCRUM, esto implica que tendremos: product owner, scrum master, development teams y algunas de las ceremonias tales como Planning, daily, sprint review o sprint retrospective. _La consulta de las diferentes herramientas que GitHub tiene para esto, es punto a evaluar estipulado en las rúbricas de evaluación._
 
 ### Modelos - Entidades
-Ver [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) y sus características.
+- [usuario - user](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#usuario-user)
+- [artículo - article](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#art%C3%ADculo-article)
+- [noticia - novelty](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#noticia-novelty)
+- [curso - course](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#curso-course)
+- [carrera - career](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#carrera-career)
 
 ### Lógica del negocio
 Ver la [lógica del negocio](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio)
