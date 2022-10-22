@@ -226,7 +226,6 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 ```
 ```json
 {
-  {
   "retunedCareer": {
     "created_at": 123246543213,
     "cohort": "Año cohorte y número",
@@ -248,7 +247,6 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
     ]
   }
 }
-}
 ```
 ```json
 {
@@ -260,5 +258,36 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
       "id": "Otro id válido Mongo de curso"
     }
   ]
+}
+```
+```json
+{
+  "retunedCareer": {
+    "created_at": 123246543213,
+    "cohort": "Año cohorte y número",
+    "coursesList": [
+      {
+        "id": "Un id válido Mongo de curso"
+      },
+      {
+        "id": "Otro id válido Mongo de curso"
+      }
+    ],
+    "description": "Una descripción",
+    "duration": 16,
+    "id": "un id válido de Mongo",
+    "name": "Un nombre",
+    "maxCapacity": 30,
+    "minCapacity": 15,
+    "modified_at": 456132465462,
+    "usersList": [
+      {
+        "id": "Un id válido Mongo de usuario"
+      },
+      {
+        "id": "Otro id válido Mongo de usuario"
+      }
+    ]
+  }
 }
 ```
