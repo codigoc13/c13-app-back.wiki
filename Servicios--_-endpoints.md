@@ -53,7 +53,7 @@ _* Todas las listas son paginadas con 10 unidades por defecto_
 ```
 ---
 
-### Autenticación`/api/auth`
+### Autenticación `/api/auth`
 
 N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
