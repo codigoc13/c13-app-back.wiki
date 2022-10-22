@@ -1,4 +1,4 @@
-#### Resumen
+### Resumen
 
 Ponderado | Alcance / Criterio | Emplear los conocimientos adquiridos en el módulo Node JS para crear un diseño de interacción entre los principales nodos de una arquitectura modelo - vista - controlador para planear el funcionamiento y la lógica del negocio del API - REST back de C13 App.
 -- | -- | --
@@ -7,7 +7,7 @@ Ponderado | Alcance / Criterio | Emplear los conocimientos adquiridos en el mód
 20% | C3 | Investigar y emplear las herramientas y los espacios de GitHub para la elaboración adecuada y estética del trabajo solicitado.
 20% | C4 | Desarrollar el hábito de cumplir con los tiempos de entrega de las actividades, trabajos y retos propuestos.
 
-#### Tabla de calificación
+### Tabla de calificación
 
 La calificación de cada participante será la ponderación de las notas de cada criterio anteriormente descrito, la aprobación se informa en la siguiente tabla:
 
