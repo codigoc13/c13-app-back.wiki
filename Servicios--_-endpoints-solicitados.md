@@ -98,7 +98,9 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
   "course": {
     "name": "Un nombre",
     "description": "Una descripción"
-    "duration": 3
+    "duration": 3,
+    "maxCapacity": 30,
+    "minCapacity": 15
   }
 }
 ```
