@@ -9,6 +9,6 @@ Crear el API-REST Back de **C13 App**.
 [c13-app-back](https://github.com/codigoc13/c13-app-back)
 
 ### Fases de creación
-- [Fase 1 - Planeación, levantamiento de requisitos y diseño](https://github.com/codigoc13/c13-app-back/wiki/Fase-1-_-Planeaci%C3%B3n-y-dise%C3%B1o)
+- [Fase 1 - Planeación y diseño](https://github.com/codigoc13/c13-app-back/wiki/Fase-1-_-Planeaci%C3%B3n-y-dise%C3%B1o)
 - Fase 2 - Implementación API dummy
 - Fase 3 - Implementación API REST 
