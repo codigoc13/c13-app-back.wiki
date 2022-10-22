@@ -97,11 +97,7 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 {
   "course": {
     "name": "Un nombre",
-    "description": [
-      {
-        "id": "Un id válido Mongo de usuario"
-      }
-    ],
+    "description": "Una descripción"
     "duration": 3
   }
 }
@@ -128,15 +124,11 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 {
   "career": {
     "name": "Un nombre",
+    "description": "Una descripción"
     "cohort": "Año cohorte y número",
     "duration": 16,
     "maxCapacity": 30,
-    "minCapacity": 15,
-    "coursesList": [
-      {
-        "id": "Un id válido Mongo de curso"
-      }
-    ]
+    "minCapacity": 15
   }
 }
 ```
