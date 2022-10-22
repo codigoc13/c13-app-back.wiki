@@ -141,6 +141,14 @@ Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozi
     type: Number,
     required: true,
   },
+  maxCapacity: {
+    type: Number,
+    required: true,
+  },
+  minCapacity: {
+    type: Number,
+    required: true,
+  },
   status: {
     type: Boolean,
     default: true
