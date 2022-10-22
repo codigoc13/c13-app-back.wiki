@@ -21,6 +21,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 ### Servicios - endpoints
 - [/api/users](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#usuarios-apiusers)
+- [/api/auth](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#autenticaci%C3%B3n-apiauth)
 - [/api/articles](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#art%C3%ADculos-apiarticles)
 - [/api/novelties](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#noticias---apinovelties)
 - [/api/courses](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#cursos-apicourses)
