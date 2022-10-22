@@ -5,8 +5,8 @@
   - Hacer todo lo del usuario público
   - Hacer login en la app 
   - Hacer logout en la app
-  - Visualizar la ruta académica en la que se encuentran 
-  - Visualizar los módulos de la ruta académica en la que se encuentran
+  - Visualizar la ruta académica en la que se encuentra
+  - Visualizar los módulos de la ruta académica en la que se encuentra
   - Modificar algunos de sus datos (Todos excepto nombre, tipo de documento y número de documento)
 ### El usuario administrador _(ADMIN_ROLE)_ puede:
   - Hacer todo lo del usuario estudiante
