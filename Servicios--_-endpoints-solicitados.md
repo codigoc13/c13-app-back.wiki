@@ -32,6 +32,26 @@ _* Todas las listas son paginadas con 10 unidades por defecto_
   }
 }
 ```
+```json
+{
+  "returnedUser": {
+    "address": "Cr 11 36 22 - Medellín",
+    "avatar_url": "La url de la imagen en cloudinary",
+    "documentNumber": "123456789",
+    "email": "uncorreovalido@gmail.com",
+    "fullName": "Nombres y apellidos",
+    "id": "un id válido de Mongo",
+    "role": "STUDENT_ROLE",
+    "typeDocument": "C.C",
+    "username": "Apodo o nickname",
+    "status": true,
+    "created_at": 123246543213,
+    "modified_at": 456132465462
+  }
+}
+```
+
+
 ---
 
 ### Artículos `/api/articles`
