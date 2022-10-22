@@ -2,4 +2,4 @@
 
 - [C13 App Back - Home](https://github.com/codigoc13/pi-c13-back/wiki)
 
-- [Fase 1 - Planeación, levantamiento de requisitos y diseño](https://github.com/codigoc13/c13-app-back/wiki/Fase-1-_-Planeaci%C3%B3n-y-dise%C3%B1o)
+- [Fase 1 - Planeación y diseño](https://github.com/codigoc13/c13-app-back/wiki/Fase-1-_-Planeaci%C3%B3n-y-dise%C3%B1o)
