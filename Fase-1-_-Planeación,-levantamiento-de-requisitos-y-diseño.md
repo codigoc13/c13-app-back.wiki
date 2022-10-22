@@ -15,7 +15,10 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 - [carrera - career](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#carrera-career)
 
 ### Lógica del negocio
-Ver la [lógica del negocio](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio)
+- [usuario público](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-p%C3%BAblico-sin-rol-puede)
+- [usuario estudiante](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-estudiante-student_role-puede)
+- [usuario administrador](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-administrador-admin_role-puede)
+
 
 
 ### Servicios - endpoints
