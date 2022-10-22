@@ -38,16 +38,16 @@ _* Todas las listas son paginadas con 10 unidades por defecto_
   "returnedUser": {
     "address": "Cr 11 36 22 - Medellín",
     "avatar_url": "La url de la imagen en cloudinary",
+    "created_at": 123246543213,
     "documentNumber": "123456789",
     "email": "uncorreovalido@gmail.com",
     "fullName": "Nombres y apellidos",
     "id": "un id válido de Mongo",
+    "modified_at": 456132465462,
     "role": "STUDENT_ROLE",
-    "typeDocument": "C.C",
-    "username": "Apodo o nickname",
     "status": true,
-    "created_at": 123246543213,
-    "modified_at": 456132465462
+    "typeDocument": "C.C",
+    "username": "Apodo o nickname"
   }
 }
 ```
@@ -73,6 +73,19 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
   "article": {
     "title": "Un título",
     "description": "Una descripción",
+    "userId": "Un id válido Mongo de usuario"
+  }
+}
+```
+```json
+{
+  "returnedArticle": {
+    "created_at": 123246543213,
+    "description": "Una descripción",
+    "id": "un id válido de Mongo",
+    "modified_at": 456132465462,
+    "status": true,
+    "title": "Un título",
     "userId": "Un id válido Mongo de usuario"
   }
 }
