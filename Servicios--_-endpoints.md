@@ -75,6 +75,8 @@ N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) |
 }
 ```
 
+---
+
 ### Artículos `/api/articles`
 
 N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
