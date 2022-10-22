@@ -118,6 +118,9 @@ N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son oblig
 4 | addCareer | Crea una carrera | `/` | POST | | | `career` | 
 5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `career` |
 5 | addUsersToCareerById | Agrega usuarios a una carrera por id | `/addUsers/id` | PATCH | `id` | | `users` |
+5 | removeUsersToCareerById | Remueve usuarios de una carrera por id | `/removeUsers/id` | PATCH | `id` | | `users` |
+5 | addCoursesToCareerById | Agrega cursos a una carrera por id | `/addCourses/id` | PATCH | `id` | | `courses` |
+5 | removeCoursesToCareerById | Remueve cursos de una carrera por id | `/removeCourses/id` | PATCH | `id` | | `courses` |
 6 | deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 5 unidades por defecto_
@@ -146,6 +149,18 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
     },
     {
       "id": "Otro id válido Mongo de usuario"
+    }
+  ]
+}
+```
+```json
+{
+  "courses": [
+    {
+      "id": "Un id válido Mongo de curso"
+    },
+    {
+      "id": "Otro id válido Mongo de curso"
     }
   ]
 }
