@@ -36,11 +36,9 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
 - El diagrama debe contener las relaciones entre las entidades - modelos, los controladores y las rutas que describa la lógica del negocio de la app.
 
 ### Método de evaluación
-Ver [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
-
-#### Resumen de criterios de evaluación
-
-Ver [resumen de criterios de evaluación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n)
+- [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1 / google sheets](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
+- [Resumen de criterios de evaluación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n#resumen)
+- [Tabla de calificación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n#tabla-de-calificaci%C3%B3n)
 
 ### Recursos
 - [Software para diagramación](https://app.diagrams.net/)
