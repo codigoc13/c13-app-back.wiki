@@ -1,15 +1,15 @@
-### Los usuarios públicos _(sin rol)_ pueden:
+### El usuario público _(sin rol)_ puede:
   - Ver las noticias 
   - Ver los artículos
-### Los usuarios estudiantes _(STUDENT_ROLE)_ pueden:
-  - Hacer todo lo de los usuarios públicos
+### El usuario estudiante _(STUDENT_ROLE)_ puede:
+  - Hacer todo lo del usuario público
   - Hacer login en la app 
   - Hacer logout en la app
   - Visualizar la ruta académica en la que se encuentran 
   - Visualizar los módulos de la ruta académica en la que se encuentran
   - Modificar algunos de sus datos (Todos excepto nombre, tipo de documento y número de documento)
-### Los usuarios administradores _(ADMIN_ROLE)_ pueden:
-  - Hacer todo lo de los usuarios estudiantes
+### El usuario administrador _(ADMIN_ROLE)_ puede:
+  - Hacer todo lo del usuario estudiante
   - Hacer login en la app
   - Hacer logout en la app
   - Gestionar (CRUD) usuarios (STUDENT_ROLE) 
