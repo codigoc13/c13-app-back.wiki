@@ -132,8 +132,8 @@ Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozi
     type: String,
     required: true,
   },
-  listCareer: {
-    type: Array, // Lista de objectid career
+  description: {
+    type: String,
     required: true,
   },
   // Duración semanas
@@ -161,6 +161,10 @@ Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozi
 ```js
 {
   name: {
+    type: String,
+    required: true,
+  },
+  description: {
     type: String,
     required: true,
   },
