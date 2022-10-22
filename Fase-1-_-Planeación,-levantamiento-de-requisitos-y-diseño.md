@@ -15,7 +15,7 @@ Ver la [lógica del negocio](https://github.com/codigoc13/c13-app-back/wiki/L%C3
 
 
 ### Servicios - endpoints
-Ver [servicios - endpoints solicitados](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints-solicitados)
+Ver [servicios - endpoints](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints)
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
