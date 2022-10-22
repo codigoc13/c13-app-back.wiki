@@ -37,14 +37,14 @@ _* Todas las listas son paginadas con 10 unidades por defecto_
 
 ### Artículos `/api/articles`
 
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | -- | --
-1 | getArticles| Lista los artículos | `/` | GET | | `from=0` `lot=5`
-2 | getDeletedArticles | Lista los artículos borrados | `/` | GET | | *`status=false` `from=0` `lot=5`
-3 | getArticleById| Obtiene un artículo por id | `/id` | GET | `id` | 
-4 | addArticle| Crea un artículo | `/` | POST | | | `article` | 
-5 | updateArticle| Actualiza un artículo por id | `/id` | PUT | `id` | | `article` |
-6 | deleteArticle| Elimina un artículo por id | `/id` | DELETE | `id` |
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | -- 
+1 | getArticles | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedArticles | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getArticleById | `/id` | GET | `id` | 
+4 | addArticle | `/` | POST | | | `article` | 
+5 | updateArticle | `/id` | PUT | `id` | | `article` |
+6 | deleteArticle | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 5 unidades por defecto_
 
@@ -60,13 +60,13 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 ---
 
 ### Noticias - `/api/novelties`
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | -- | --
-1 | getNovelties | Lista las noticias  | `/` | GET | | `from=0` `lot=5`
-2 | getDeletedNovelties | Lista las noticias borradas | `/` | GET | | *`status=false` `from=0` `lot=5`
-3 | getNoveltyById | Obtiene una noticia por id | `/id` | GET | `id`
-4 | addNovelty | Crea una carrera | `/` | POST | | | `novelty` | 
-5 | updateNovelty | Actualiza una carrera por id | `/id` | PUT | `id` | | `novelty` |
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+1 | getNovelties | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedNovelties | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getNoveltyById | `/id` | GET | `id`
+4 | addNovelty | `/` | POST | | | `novelty` | 
+5 | updateNovelty | `/id` | PUT | `id` | | `novelty` |
 
 _* Todas las listas son paginadas con 5 unidades por defecto_
 
@@ -83,14 +83,14 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 ---
 
 ### Cursos `/api/courses`  
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | -- | --
-1 | getCourses | Lista los cursos | `/` | GET | | `from=0` `lot=5`
-2 | getDeletedCourses | Lista los cursos borrados | `/` | GET | | *`status=false` `from=0` `lot=5`
-3 | getCourseById | Obtiene un curso por id | `/id` | GET | `id` |
-4 | addCourse| Crea un curso | `/` | POST | | | `course` | 
-5 | updateCourse| Actualiza un curso por id | `/id` | PUT | `id` | | `course` |
-6 | deleteCourse| Elimina un curso por id | `/id` | DELETE | `id` |
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+1 | getCourses | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedCourses | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getCourseById | `/id` | GET | `id` |
+4 | addCourse | `/` | POST | | | `course` | 
+5 | updateCourse | | `/id` | PUT | `id` | | `course` |
+6 | deleteCourse | | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 5 unidades por defecto_
 
@@ -110,18 +110,18 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 ---
 
 ### Carreras `/api/careers`  
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | -- | --
-1 | getCareers | Lista las carreras | `/` | GET | | `from=0` `lot=5`
-2 | getDeletedCareers | Lista las carreras borradas | `/` | GET | | *`status=false` `from=0` `lot=5`
-3 | getCareerById | Obtiene una carrera por id | `/id` | GET | `id` | 
-4 | addCareer | Crea una carrera | `/` | POST | | | `career` | 
-5 | updateCareer | Actualiza una carrera por id | `/id` | PUT | `id` | | `career` |
-6 | addUsersToCareerById | Agrega usuarios a una carrera por id | `/addUsers/id` | PATCH | `id` | | `users` |
-7 | removeUsersToCareerById | Remueve usuarios de una carrera por id | `/removeUsers/id` | PATCH | `id` | | `users` |
-8 | addCoursesToCareerById | Agrega cursos a una carrera por id | `/addCourses/id` | PATCH | `id` | | `courses` |
-9 | removeCoursesToCareerById | Remueve cursos de una carrera por id | `/removeCourses/id` | PATCH | `id` | | `courses` |
-10 | deleteCareer | Elimina una carrera por id | `/id` | DELETE | `id` |
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | --
+1 | getCareers | `/` | GET | | `from=0` `lot=5`
+2 | getDeletedCareers | `/` | GET | | *`status=false` `from=0` `lot=5`
+3 | getCareerById | `/id` | GET | `id` | 
+4 | addCareer | `/` | POST | | | `career` | 
+5 | updateCareer | `/id` | PUT | `id` | | `career` |
+6 | addUsersToCareerById | `/addUsers/id` | PATCH | `id` | | `users` |
+7 | removeUsersToCareerById | `/removeUsers/id` | PATCH | `id` | | `users` |
+8 | addCoursesToCareerById | `/addCourses/id` | PATCH | `id` | | `courses` |
+9 | removeCoursesToCareerById | `/removeCourses/id` | PATCH | `id` | | `courses` |
+10 | deleteCareer | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 5 unidades por defecto_
 
