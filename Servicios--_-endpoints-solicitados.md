@@ -25,6 +25,7 @@ _* Todas las listas son paginadas con 10 unidades por defecto_
     "typeDocument": "C.C",
     "documentNumber": "123456789",
     "email": "uncorreovalido@gmail.com",
+    "password": "123456",
     "username": "Apodo o nickname",
     "address": "Cr 11 36 22 - Medellín",
     "avatar_url": "Una url de una imagen", // Por validar
