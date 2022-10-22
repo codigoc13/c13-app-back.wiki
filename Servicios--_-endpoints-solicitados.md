@@ -3,19 +3,19 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 
 ### Usuarios `/api/users`
 
-N° | Servicio | Acción |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
--- | -- | -- | -- | -- | -- | -- | --
-1 | getUsers | Lista los usuarios | `/` | GET | | `from=0` `lot=10`
-2 | getDeletedUsers | Lista los usuarios borrados | `/` | GET | | *`status=false` `from=0` `lot=10`
-3 | getUsersByRole | Lista los usuarios por rol | `/role` | GET | `role` | `from=0` `lot=10`
-4 | getUsersByCareer | Lista los usuarios por carrera | `/career` | GET | `career` | `from=0` `lot=10`
-5 | getUsersByCourse | Lista los usuarios por curso | `/course` | GET | `course` | `from=0` `lot=10`
-6 | getCurrentUser | Obtiene el usuario logueado | `/logged` | GET |
-7 | getUserById | Obtiene un usuario por id | `/id` | GET | `id`
-8 | getUserByDocNum | Obtiene un usuario por número de documento | `/docNum` | GET | `docNum`
-9 | addUser | Crea un usuario | `/` | POST | | | `user` | 
-10 | updateUser | Actualiza un usuario por id | `/id` | PUT | `id` | | `user` |
-11 | deleteUser | Elimina un usuario por id | `/id` | DELETE | `id` |
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | -- 
+1 | getUsers | `/` | GET | | `from=0` `lot=10`
+2 | getDeletedUsers | `/` | GET | | *`status=false` `from=0` `lot=10`
+3 | getUsersByRole | `/role` | GET | `role` | `from=0` `lot=10`
+4 | getUsersByCareer | `/career` | GET | `career` | `from=0` `lot=10`
+5 | getUsersByCourse | `/course` | GET | `course` | `from=0` `lot=10`
+6 | getCurrentUser | `/logged` | GET |
+7 | getUserById | `/id` | GET | `id`
+8 | getUserByDocNum | `/docNum` | GET | `docNum`
+9 | addUser | `/` | POST | | | `user` | 
+10 | updateUser | `/id` | PUT | `id` | | `user` |
+11 | deleteUser | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 10 unidades por defecto_
 
