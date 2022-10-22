@@ -153,11 +153,15 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 ```
 ```json
 {
-  "novelty": {
-    "title": "Un título",
+  "returnedCourse": {
+    "created_at": 123246543213,
     "description": "Una descripción",
-    "imgUrl": "Una url de una imagen", // Por validar
-    "userId": "Un id válido Mongo de usuario"
+    "duration": 3,
+    "id": "un id válido de Mongo",
+    "maxCapacity": 30,
+    "minCapacity": 15,
+    "modified_at": 456132465462,
+    "name": "Un nombre"
   }
 }
 ```
