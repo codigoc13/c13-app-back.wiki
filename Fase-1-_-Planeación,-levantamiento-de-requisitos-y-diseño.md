@@ -19,10 +19,12 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 - [usuario estudiante](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-estudiante-student_role-puede)
 - [usuario administrador](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-administrador-admin_role-puede)
 
-
-
 ### Servicios - endpoints
-Ver [servicios - endpoints](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints)
+- [/api/users](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#usuarios-apiusers)
+- [/api/articles](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#art%C3%ADculos-apiarticles)
+- [/api/novelties](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#noticias---apinovelties)
+- [/api/courses](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#cursos-apicourses)
+- [/api/careers](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#carreras-apicareers)
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
