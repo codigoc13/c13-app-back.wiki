@@ -51,9 +51,29 @@ _* Todas las listas son paginadas con 10 unidades por defecto_
   }
 }
 ```
-
-
 ---
+
+### Autenticación`/api/auth`
+
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+-- | -- | -- | -- | -- | -- | -- 
+1 | login | `/login` | POST | | | `credentials`
+
+```json
+{
+  "credentials": {
+    "email/username": "emailvalido@gmail.com/nickname",
+    "password": "123456",
+  }
+}
+```
+```json
+{
+  "response": {
+    "token": "Un token válido"
+  }
+}
+```
 
 ### Artículos `/api/articles`
 
