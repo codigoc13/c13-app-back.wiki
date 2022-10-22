@@ -119,7 +119,7 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
     "created_at": 123246543213,
     "description": "Una descripción",
     "id": "un id válido de Mongo",
-    "imgUrl": "La url de la imagen en cloudinary"
+    "imgUrl": "La url de la imagen en cloudinary",
     "modified_at": 456132465462,
     "title": "Un título",
     "userId": "Un id válido Mongo de usuario"
@@ -144,7 +144,7 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 {
   "course": {
     "name": "Un nombre",
-    "description": "Una descripción"
+    "description": "Una descripción",
     "duration": 3,
     "maxCapacity": 30,
     "minCapacity": 15
@@ -187,11 +187,28 @@ _* Todas las listas son paginadas con 5 unidades por defecto_
 {
   "career": {
     "name": "Un nombre",
-    "description": "Una descripción"
+    "description": "Una descripción",
     "cohort": "Año cohorte y número",
     "duration": 16,
     "maxCapacity": 30,
     "minCapacity": 15
+  }
+}
+```
+```json
+{
+  "retunedCareer": {
+    "created_at": 123246543213,
+    "cohort": "Año cohorte y número",
+    "coursesList": [],
+    "description": "Una descripción",
+    "duration": 16,
+    "id": "un id válido de Mongo",
+    "name": "Un nombre",
+    "maxCapacity": 30,
+    "minCapacity": 15,
+    "modified_at": 456132465462,
+    "usersList": []
   }
 }
 ```
