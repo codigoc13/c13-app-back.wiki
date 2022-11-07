@@ -1,5 +1,5 @@
 ### Objetivo
-Realizar el diagrama de las [entidades - modelos](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades).
+Realizar el diagrama de las [modelos - entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades).
 
 ### Enunciado
 
