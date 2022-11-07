@@ -13,6 +13,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 - [noticia - novelty](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#noticia-novelty)
 - [curso - course](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#curso-course)
 - [carrera - career](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#carrera-career)
+- [cohorte - cohort](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#cohorte-cohort)
 
 ### Lógica del negocio
 - [usuario público](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-p%C3%BAblico-sin-rol-puede)
