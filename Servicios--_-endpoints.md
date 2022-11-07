@@ -2,7 +2,7 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 
 ### Usuarios `/api/users`
 
-N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
+N° | Servicio |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
 1 | findAll | `/` | GET | | `from=0` `lot=10`
 2 | findByTerm | `/term` | GET | `term` | `from=0` `lot=10`
