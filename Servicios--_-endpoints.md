@@ -16,7 +16,6 @@ N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 2 | findAll | GET | `/` | | `from=0` `lot=10`
 3 | update | PATCH | `/id` | `id` | | `entity` |
 4 | delete | DELETE | `/id` | `id` |
-5 | findByTerm | GET | `/term` | `term` | `from=0` `lot=10`
 
 ### Tabla de servicios de búsqueda
 
