@@ -85,13 +85,13 @@ const ArticleSchema = Schema({
     type: String,
     required: [true, 'La descripción es requerida'],
   },
+  imgUrl: {
+    type: String,
+  },
   user: {
     type: Schema.Types.ObjectId,
     ref: 'User',
     required: true,
-  },
-  imgUrl: {
-    type: String,
   },
   status: {
     type: Boolean,
@@ -114,37 +114,40 @@ module.exports = model('Article', ArticleSchema)
 ### Noticia `novelty`  
 Se le asignó el nombre _novelty_ ya que la palabra [new](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new) es reservada en el lenguaje `JS`.
 ```js
-{
+const { Schema, model } = require('mongoose')
+
+const NoveltySchema = Schema({
   title: {
     type: String,
-    required: true,
+    required: [true, 'El título es requerido'],
   },
   description: {
     type: String,
-    required: true,
+    required: [true, 'La descripción es requerida'],
   },
   imgUrl: {
     type: String,
-    required: true,
   },
-  userId: { //autor
-    type: ObjectId,
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
     required: true,
   },
   status: {
     type: Boolean,
-    default: true
+    required: true,
+    default: true,
   },
-  created_at: {
-    type: Datetime,
-    default: now()
+  createdAt: {
+    type: Date,
+    required: true,
   },
-  modified_at: {
-    type: Datetime,
-    default: now()
+  updateAt: {
+    type: Date,
   },
-}
+})
 
+module.exports = model('Novelty', NoveltySchema)
 ```
 ---
 
