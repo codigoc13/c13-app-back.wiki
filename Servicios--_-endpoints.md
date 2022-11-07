@@ -9,7 +9,6 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 - Carreras `/api/careers`  
 
 ### Tabla de servicios básicos
-Cada una de las anteriores entidades contiene la siguiente tabla de endpoints:
 
 N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
@@ -18,6 +17,13 @@ N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 3 | update | PATCH | `/id` | `id` | | `entity` |
 4 | delete | DELETE | `/id` | `id` |
 5 | findByTerm | GET | `/term` | `term` | `from=0` `lot=10`
+
+### Tabla de servicios de búsqueda
+
+N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | -- 
+1 | findByTerm | GET | `/term` | `term` | `from=0` `lot=10`
+2 | findByCollectionByTerm | GET | `/collection/term` | `collection` `term` | `from=0` `lot=10`
 
 ##### _Todas las listas son paginadas con 10 unidades por defecto_
 
