@@ -32,10 +32,8 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
 - El diagrama debe contener la totalidad de:
   - Los modelos - entidades con sus características
-  - Los controladores necesarios modulados lógicamente
-  - Las rutas necesarias moduladas lógicamente
 
-- El diagrama debe contener las relaciones entre las entidades - modelos, los controladores y las rutas que describa la lógica del negocio de la app.
+- El diagrama debe contener las relaciones entre las entidades - modelos.
 
 ### Método de evaluación
 - [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1 / google sheets](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
