@@ -22,7 +22,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 ### Servicios - endpoints
 - [Ruta raíz de cada entidad - modelo](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#ruta-ra%C3%ADz-de-cada-entidad---modelo)
-- [Tabla de servicios para cada entidad - modelo](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios)
+- [Tabla de servicios básicos para cada entidad - modelo](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios-b%C3%A1sicos)
 - [Autenticación](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios)
 
 ### Criterios de aceptación
