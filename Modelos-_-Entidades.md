@@ -285,7 +285,11 @@ const CohortSchema = Schema({
   },
   careers: {
     type: [Schema.Types.ObjectId],
-    ref: 'Carrer',
+    ref: 'Career',
+  },
+  participants: {
+    type: [Schema.Types.ObjectId],
+    ref: 'User',
   },
   user: {
     type: Schema.Types.ObjectId,
