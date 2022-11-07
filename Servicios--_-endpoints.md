@@ -17,6 +17,8 @@ N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 3 | update | PATCH | `/id` | `id` | | `entity` |
 4 | delete | DELETE | `/id` | `id` |
 
+##### _Todas las listas son paginadas con 10 unidades por defecto_
+
 ### Tabla de servicios de búsqueda
 
 N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
