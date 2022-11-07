@@ -153,41 +153,53 @@ module.exports = model('Novelty', NoveltySchema)
 
 ### Curso `course`
 ```js
-{
+const { Schema, model } = require('mongoose')
+
+const CourseSchema = Schema({
   name: {
     type: String,
-    required: true,
+    required: [true, 'El nombre es requerido'],
   },
   description: {
     type: String,
-    required: true,
+    required: [true, 'La descripción es requerida'],
   },
-  // Duración semanas
   duration: {
     type: Number,
-    required: true,
+    required: [true, 'La duración es requerida'],
+    // medida de tiempo: semanas
   },
   maxCapacity: {
     type: Number,
-    required: true,
+    required: [true, 'La capacidad máxima es requerida'],
   },
-  minCapacity: {
+  minRequired: {
     type: Number,
+    required: [true, 'El mínimo es requerido '],
+  },
+  imgUrl: {
+    type: String,
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
     required: true,
   },
   status: {
     type: Boolean,
-    default: true
+    required: true,
+    default: true,
   },
-  created_at: {
-    type: Datetime,
-    default: now()
+  createdAt: {
+    type: Date,
+    required: true,
   },
-  modified_at: {
-    type: Datetime,
-    default: now()
+  updateAt: {
+    type: Date,
   },
-}
+})
+
+module.exports = model('Course', CourseSchema)
 ```  
 ---
 
