@@ -77,7 +77,7 @@ Los artículos son los medios para contar quiénes somos.
 const { Schema, model } = require('mongoose')
 
 const ArticleSchema = Schema({
-  tittle: {
+  title: {
     type: String,
     required: [true, 'El título es requerido'],
   },
