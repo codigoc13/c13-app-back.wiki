@@ -18,6 +18,8 @@
   - Gestionar (CRUD) artículos
   - Gestionar (CRUD) carreras
   - Gestionar (CRUD) módulos
+  - Gestionar (CRUD) cohorte
+
 
 
 _*La eliminación de los documentos será en modo soft delete_
