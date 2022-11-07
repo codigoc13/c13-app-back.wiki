@@ -8,7 +8,7 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 - Cursos `/api/courses`  
 - Carreras `/api/careers`  
 
-### Tabla de servicios
+### Tabla de servicios básicos
 Cada una de las anteriores entidades contiene la siguiente tabla de endpoints:
 
 N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
