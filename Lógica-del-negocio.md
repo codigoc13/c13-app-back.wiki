@@ -12,13 +12,12 @@
   - Hacer todo lo del usuario estudiante
   - Hacer login en la app
   - Hacer logout en la app
-  - Gestionar (CRUD) usuarios (STUDENT_ROLE) 
-  - Gestionar (CRUD) usuarios administrativos (ADMIN_ROLE)
+  - Gestionar (CRUD) usuarios
   - Gestionar (CRUD) noticias
   - Gestionar (CRUD) artículos
   - Gestionar (CRUD) carreras
   - Gestionar (CRUD) módulos
-  - Gestionar (CRUD) cohorte
+  - Gestionar (CRUD) cohortes
 
 
 
