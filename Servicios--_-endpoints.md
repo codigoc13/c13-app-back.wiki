@@ -20,13 +20,11 @@ N° | Servicio |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 5 | findByTerm | `/term` | GET | `term` | `from=0` `lot=10`
 
 ##### _Todas las listas son paginadas con 10 unidades por defecto_
----
 
 ### Autenticación `/api/auth`
 
 N° | Servicio |Ruta | Verbo | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
 1 | login | `/login` | POST | | | `credentials`
----
 
 
