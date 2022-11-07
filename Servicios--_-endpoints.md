@@ -11,13 +11,13 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 ### Tabla de servicios
 Cada una de las anteriores entidades contiene la siguiente tabla de endpoints:
 
-N° | Servicio |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
-1 | create | `/` | POST | | | `entity` | 
-2 | findAll | `/` | GET | | `from=0` `lot=10`
-3 | update | `/id` | PATCH | `id` | | `entity` |
-4 | delete | `/id` | DELETE | `id` |
-5 | findByTerm | `/term` | GET | `term` | `from=0` `lot=10`
+1 | create | POST |`/` | | | `entity` | 
+2 | findAll | GET | `/` | | `from=0` `lot=10`
+3 | update | PATCH | `/id` | `id` | | `entity` |
+4 | delete | DELETE | `/id` | `id` |
+5 | findByTerm | GET | `/term` | `term` | `from=0` `lot=10`
 
 ##### _Todas las listas son paginadas con 10 unidades por defecto_
 
