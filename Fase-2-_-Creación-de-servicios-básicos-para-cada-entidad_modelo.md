@@ -6,7 +6,11 @@ Cada [equipo](https://github.com/codigoc13/c13-app-back/wiki/Conformaci%C3%B3n-d
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
-- Cada
+- Repositorio GitHub con:
+  - Readme explicando cómo iniciar el proyecto y el stack usado.
+  - Wiki con la explicación del proyecto, la cual debe incluir pantallazos de los datos necesarios introducidos a mano en la BD para la realización de su trabajo asignado.
+  - Código desarrollado.
+  - Link con documentación de Postman con sus endpoints correspondientes.
 
 ### Método de evaluación
 - [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1 / google sheets](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
