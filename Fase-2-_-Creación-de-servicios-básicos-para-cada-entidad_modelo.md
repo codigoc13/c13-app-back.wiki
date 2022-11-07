@@ -13,7 +13,7 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
   - Link con documentación de Postman con sus endpoints correspondientes.
 
 ### Método de evaluación
-- [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1 / google sheets](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
+- [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 2 / google sheets](https://docs.google.com/spreadsheets/d/1uXQzJkBc7ruH2mAGehzSDC1HDoR1uZxKmhRcQQA3wbA/edit?usp=sharing)
 - [Resumen de criterios de evaluación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n-_-Fase-2#resumen)
 - [Tabla de calificación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n-_-Fase-2#tabla-de-calificaci%C3%B3n)
 
