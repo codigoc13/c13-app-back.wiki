@@ -10,41 +10,7 @@ N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) |
 3 | update | `/id` | PATCH | `id` | | `user` |
 4 | delete | `/id` | DELETE | `id` |
 
-_* Todas las listas son paginadas con 10 unidades por defecto_
-
-```json
-{
-  "user": {
-    "fullName": "Nombres y apellidos",
-    "typeDocument": "C.C",
-    "documentNumber": "123456789",
-    "email": "uncorreovalido@gmail.com",
-    "password": "123456",
-    "username": "Apodo o nickname",
-    "address": "Cr 11 36 22 - Medellín",
-    "avatar_url": "Una url de una imagen", // Por validar
-    "role": "STUDENT_ROLE"
-  }
-}
-```
-```json
-{
-  "returnedUser": {
-    "address": "Cr 11 36 22 - Medellín",
-    "avatar_url": "La url de la imagen en cloudinary",
-    "created_at": 123246543213,
-    "documentNumber": "123456789",
-    "email": "uncorreovalido@gmail.com",
-    "fullName": "Nombres y apellidos",
-    "id": "un id válido de Mongo",
-    "modified_at": 456132465462,
-    "role": "STUDENT_ROLE",
-    "status": true,
-    "typeDocument": "C.C",
-    "username": "Apodo o nickname"
-  }
-}
-```
+##### _Todas las listas son paginadas con 10 unidades por defecto_
 ---
 
 ### Autenticación `/api/auth`
