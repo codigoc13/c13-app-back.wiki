@@ -1,2 +1,2 @@
 ### Objetivo
-Realizar los [servicios básicos](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios-b%C3%A1sicos) para cada entidad - modelo teniendo en cuenta la [ruta raíz](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios-b%C3%A1sicos) de cada uno de ellos.
+Realizar los [servicios básicos](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios-b%C3%A1sicos) para cada modelo - entidad teniendo en cuenta la [ruta raíz](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios-b%C3%A1sicos) de cada uno de ellos.
