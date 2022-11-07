@@ -1,5 +1,5 @@
 ### Objetivo
-Realizar el diagrama de las entidades - modelos y su interacción de tal forma que cumpla con la [lógica del negocio](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio).
+Realizar el diagrama de las [entidades - modelos](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades).
 
 ### Enunciado
 
