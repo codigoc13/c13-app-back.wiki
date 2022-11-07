@@ -4,17 +4,11 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 
 N° | Servicio |Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
-1 | getUsers | `/` | GET | | `from=0` `lot=10`
-2 | getDeletedUsers | `/` | GET | | *`status=false` `from=0` `lot=10`
-3 | getUsersByRole | `/role` | GET | `role` | `from=0` `lot=10`
-4 | getUsersByCareer | `/career` | GET | `career` | `from=0` `lot=10`
-5 | getUsersByCourse | `/course` | GET | `course` | `from=0` `lot=10`
-6 | getCurrentUser | `/logged` | GET |
-7 | getUserById | `/id` | GET | `id`
-8 | getUserByDocNum | `/docNum` | GET | `docNum`
-9 | addUser | `/` | POST | | | `user` | 
-10 | updateUser | `/id` | PUT | `id` | | `user` |
-11 | deleteUser | `/id` | DELETE | `id` |
+1 | findAll | `/` | GET | | `from=0` `lot=10`
+2 | findByTerm | `/term` | GET | `term` | `from=0` `lot=10`
+2 | create| `/` | POST | | | `user` | 
+3 | update | `/id` | PATCH | `id` | | `user` |
+4 | delete | `/id` | DELETE | `id` |
 
 _* Todas las listas son paginadas con 10 unidades por defecto_
 
