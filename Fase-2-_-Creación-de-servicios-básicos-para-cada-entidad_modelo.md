@@ -18,5 +18,4 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
 - [Tabla de calificación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n-_-Fase-2#tabla-de-calificaci%C3%B3n)
 
 ### Recursos
-- [Software para diagramación](https://app.diagrams.net/)
-- [GitHub](https://github.com/)
+- [rest-server](https://github.com/codigoc13/rest-server)
