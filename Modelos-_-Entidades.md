@@ -205,50 +205,106 @@ module.exports = model('Course', CourseSchema)
 
 ### Carrera `career`  
 ```js
-{
+const { Schema, model } = require('mongoose')
+
+const CareerSchema = Schema({
   name: {
     type: String,
-    required: true,
+    required: [true, 'El nombre es requerido'],
   },
   description: {
     type: String,
-    required: true,
+    required: [true, 'La descripción es requerida'],
   },
-  cohort: {
-    type: String,
-    required: true,
-  },
-  duration: { // Por semana
+  duration: {
     type: Number,
-    required: true,
+    required: [true, 'La duración es requerida'],
+    // medida de tiempo: semanas
   },
   maxCapacity: {
     type: Number,
-    required: true,
+    required: [true, 'La capacidad máxima es requerida'],
   },
-  minCapacity: {
+  minRequired: {
     type: Number,
-    required: true,
+    required: [true, 'El mínimo es requerido '],
   },
-  coursesList: {
-    type: Array, // Lista de objectId de cursos
-    required: true,
+  imgUrl: {
+    type: String,
   },
-  usersList: {
-    type: Array, // Lista de objectId de usuarios
+  courses: {
+    type: [Schema.Types.ObjectId],
+    ref: 'Course',
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
     required: true,
   },
   status: {
     type: Boolean,
-    default: true
+    required: true,
+    default: true,
   },
-  created_at: {
-    type: Datetime,
-    default: now()
+  createdAt: {
+    type: Date,
+    required: true,
   },
-  modified_at: {
-    type: Datetime,
-    default: now()
+  updateAt: {
+    type: Date,
   },
-}
+})
+
+module.exports = model('Career', CareerSchema)
+```
+---
+### Cohorte `cohort`  
+```js
+const { Schema, model } = require('mongoose')
+
+const CohortSchema = Schema({
+  code: {
+    type: String,
+    required: true,
+    // Combinación automática de año y carrera
+  },
+  description: {
+    type: String,
+  },
+  duration: {
+    type: Number,
+    required: [true, 'La duración es requerida'],
+    // medida de tiempo: semanas
+  },
+  quantity: {
+    type: Number,
+    required: [true, 'La cantidad es requerida'],
+  },
+  imgUrl: {
+    type: String,
+  },
+  careers: {
+    type: [Schema.Types.ObjectId],
+    ref: 'Carrer',
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
+    required: true,
+  },
+  status: {
+    type: Boolean,
+    required: true,
+    default: true,
+  },
+  createdAt: {
+    type: Date,
+    required: true,
+  },
+  updateAt: {
+    type: Date,
+  },
+})
+
+module.exports = model('Cohort', CohortSchema)
 ```
