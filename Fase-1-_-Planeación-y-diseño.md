@@ -21,12 +21,9 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 - [usuario administrador](https://github.com/codigoc13/c13-app-back/wiki/L%C3%B3gica-del-negocio#el-usuario-administrador-admin_role-puede)
 
 ### Servicios - endpoints
-- [/api/users](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#usuarios-apiusers)
-- [/api/auth](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#autenticaci%C3%B3n-apiauth)
-- [/api/articles](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#art%C3%ADculos-apiarticles)
-- [/api/novelties](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#noticias---apinovelties)
-- [/api/courses](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#cursos-apicourses)
-- [/api/careers](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#carreras-apicareers)
+- [Ruta raíz de cada entidad - modelo](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#ruta-ra%C3%ADz-de-cada-entidad---modelo)
+- [Tabla de servicios para cada entidad - modelo](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios)
+- [Autenticación](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios)
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
