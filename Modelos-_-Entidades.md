@@ -74,31 +74,40 @@ module.exports = model('User', UserSchema)
 Los artículos son los medios para contar quiénes somos. 
 
 ```js
-{
+const { Schema, model } = require('mongoose')
+
+const ArticleSchema = Schema({
   tittle: {
     type: String,
-    required: true,
+    required: [true, 'El título es requerido'],
   },
   description: {
     type: String,
+    required: [true, 'La descripción es requerida'],
+  },
+  user: {
+    type: Schema.Types.ObjectId,
+    ref: 'User',
     required: true,
   },
-  userId: {
-    type: ObjectId,
+  imgUrl: {
+    type: String,
   },
   status: {
     type: Boolean,
-    default: true
+    required: true,
+    default: true,
   },
-  created_at: {
-    type: Datetime,
-    default: now()
+  createdAt: {
+    type: Date,
+    required: true,
   },
-  modified_at: {
-    type: Datetime,
-    default: now()
+  updateAt: {
+    type: Date,
   },
-}
+})
+
+module.exports = model('Article', ArticleSchema)
 ```
 ---
 
