@@ -1,6 +1,6 @@
 Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
 
-Ruta raíz de cada entidad - modelo:
+### Ruta raíz de cada entidad - modelo:
 
 - Usuarios `/api/users`
 - Artículos `/api/articles`
@@ -8,6 +8,7 @@ Ruta raíz de cada entidad - modelo:
 - Cursos `/api/courses`  
 - Carreras `/api/careers`  
 
+### Tabla de servicios
 Cada una de las anteriores entidades contiene la siguiente tabla de endpoints:
 
 N° | Servicio |Ruta | Verbo | Parámetro | Consultas | Cuerpo
