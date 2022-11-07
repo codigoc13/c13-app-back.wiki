@@ -23,8 +23,8 @@ N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 
 ### Autenticación `/api/auth`
 
-N° | Servicio |Ruta | Verbo | Parámetro | Consultas | Cuerpo
+N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 -- | -- | -- | -- | -- | -- | -- 
-1 | login | `/login` | POST | | | `credentials`
+1 | login | POST | `/login` | | | `credentials`
 
 
