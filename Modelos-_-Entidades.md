@@ -266,7 +266,7 @@ const CohortSchema = Schema({
   code: {
     type: String,
     required: true,
-    // Combinación automática de año y carrera
+    // Combinación automática de año, carrera, etc. Por afinar.
   },
   description: {
     type: String,
