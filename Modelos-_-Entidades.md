@@ -2,61 +2,71 @@
 
 ### Usuario `user`  
 ```js
-{
-  fullName: {
+const { Schema, model } = require('mongoose')
+
+const UserSchema = Schema({
+  name: {
     type: String,
-    required: true,
+    required: [true, 'El nombre es requerido'],
   },
-  typeDocument: {
+  lastName: {
     type: String,
-    required: true,
-    enum: ['C.C', 'T.I', 'T.E']
-  },
-  documentNumber: {
-    type: String,
-    required: true,
-    unique: true
-  },
-  email: {
-    type: String,
-    required: true,
-    unique: true
-  },
-  password: {
-    type: String,
-    required: true,
+    required: [true, 'El apellido es requerido'],
   },
   username: {
     type: String,
-    required: true,
-    unique: true
+    required: [true, 'El nombre de usuario - nickname es requerido'],
+  },
+  avatarUrl: {
+    type: String,
+  },
+  typeDocument: {
+    type: String,
+    required: [true, 'El tipo de documento es requerido'],
+    // enum: ['C.C', 'T.I', 'C.E],
+  },
+  numberDocument: {
+    type: String,
+    required: [true, 'El número de documento es requerido'],
+    unique: true,
   },
   address: {
     type: String,
-    required: true,
+    required: [true, 'La dirección es requerida'],
   },
-  avatar_url: {
+  phoneNumbers: {
+    type: [String],
+    required: [true, 'Al menos un número de contacto es requerido'],
+  },
+  email: {
     type: String,
-    required: true,
+    required: [true, 'El correo electrónico es requerido'],
+    unique: true,
+  },
+  password: {
+    type: String,
+    required: [true, 'La contraseña es requerida'],
   },
   role: {
     type: String,
-    required: true,
-    enum: ['ADMIN_ROLE', 'STUDENT_USER']
+    required: [true, 'El rol es requerido'],
+    // enum: ['ADMIN_ROLE', 'STUDENT_ROLE'],
   },
   status: {
     type: Boolean,
-    default: true
+    required: true,
+    default: true,
   },
-  created_at: {
-    type: Datetime,
-    default: now()
+  createdAt: {
+    type: Date,
+    required: true,
   },
-  modified_at: {
-    type: Datetime,
-    default: now()
+  updateAt: {
+    type: Date,
   },
-}
+})
+
+module.exports = model('User', UserSchema)
 ```
 ---
 
