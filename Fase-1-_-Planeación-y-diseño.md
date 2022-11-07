@@ -30,10 +30,7 @@ Realizar el diagrama de la interacción de los modelos, controladores y rutas (e
 
 ### Criterios de aceptación
 Los siguientes requisitos son mínimos para que el proyecto sea considerado para la entrega:
-- El diagrama debe contener la totalidad de:
-  - Los modelos - entidades con sus características
-
-- El diagrama debe contener las relaciones entre las entidades - modelos.
+- El diagrama debe contener la totalidad de sus entidades - modelos y sus relaciones.
 
 ### Método de evaluación
 - [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 1 / google sheets](https://docs.google.com/spreadsheets/d/1zWAOao4Pb7Mcr6ItC6VkNVdYevrkfBUDkGIPW2Dii0g/edit?usp=sharing)
