@@ -1,5 +1,7 @@
 **Importante:** Todos los **modelos - entidades** tienen el campo `id` tipo _ObjectId_ generado por defecto por la librería que se usará, [Mongoose](https://mongoosejs.com/).
 
+La realización de los servicios básicos estará a cargo de cada equipo.
+
 ### Usuario `user`  
 ```js
 const { Schema, model } = require('mongoose')
