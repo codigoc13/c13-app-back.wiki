@@ -7,7 +7,7 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 - Noticias `/api/novelties`
 - Cursos `/api/courses`  
 - Carreras `/api/careers`
-- Cohorte `/api/cohorts`
+- Cohortes `/api/cohorts`
 - Autenticación `/api/auth`
 
 ### Tabla de servicios básicos
