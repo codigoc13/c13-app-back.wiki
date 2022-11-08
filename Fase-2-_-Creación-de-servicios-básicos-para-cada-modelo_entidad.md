@@ -1,7 +1,7 @@
 ### Objetivos
 - Realizar los [servicios básicos](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#tabla-de-servicios-b%C3%A1sicos) para cada [modelo-entidad](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades) teniendo en cuenta la [ruta raíz](https://github.com/codigoc13/c13-app-back/wiki/Servicios--_-endpoints#ruta-ra%C3%ADz-de-cada-entidad---modelo) de cada uno de ellos.
-- Desplegar el API REST
-- Crear la documentación de los servicios
+- Hacer despliegue del API REST.
+- Crear y poner a disposición la documentación de los servicios generados.
 
 
 ### Enunciado
