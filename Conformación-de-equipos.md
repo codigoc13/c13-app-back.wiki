@@ -1,4 +1,4 @@
-Equipo | Nombre | Repositorio | Entidad - Modelo
+Equipo | Nombre | Repositorio | Modelo-Entidad
 --|--|--|--
 Aqua | *Jordan Rendón | [c13-app-back-Aqua](https://github.com/JordanRendon/c13-app-back-Aqua) | [Cohorts](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#cohorte-cohort)
 Aqua | Sandra Zúñiga | [c13-app-back-Aqua](https://github.com/JordanRendon/c13-app-back-Aqua) | [Cohorts](https://github.com/codigoc13/c13-app-back/wiki/Modelos-_-Entidades#cohorte-cohort)
