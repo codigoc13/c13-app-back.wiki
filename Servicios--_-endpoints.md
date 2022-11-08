@@ -4,7 +4,7 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 
 - Usuarios `/api/users`
 - Artículos `/api/articles`
-- Noticias - `/api/novelties`
+- Noticias `/api/novelties`
 - Cursos `/api/courses`  
 - Carreras `/api/careers`
 - Autenticación `/api/auth`
