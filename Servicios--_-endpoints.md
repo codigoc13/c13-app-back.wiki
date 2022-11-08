@@ -6,7 +6,8 @@ Se recomienda mirar el cuadro resumen [formas de enviar y recibir datos en las p
 - Artículos `/api/articles`
 - Noticias - `/api/novelties`
 - Cursos `/api/courses`  
-- Carreras `/api/careers`  
+- Carreras `/api/careers`
+- Autenticación `/api/auth`
 
 ### Tabla de servicios básicos
 
@@ -19,6 +20,12 @@ N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 
 ##### _Todas las listas son paginadas con 10 unidades por defecto_
 
+### Autenticación 
+
+N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
+-- | -- | -- | -- | -- | -- | -- 
+1 | login | POST | `/login` | | | `credentials`
+
 ### Tabla de servicios de búsqueda
 
 N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
@@ -27,11 +34,5 @@ N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
 2 | findByCollectionByTerm | GET | `/collection/term` | `collection` `term` | `from=0` `lot=10`
 
 ##### _Todas las listas son paginadas con 10 unidades por defecto_
-
-### Autenticación `/api/auth`
-
-N° | Servicio | Verbo | Ruta | Parámetro | Consultas | Cuerpo
--- | -- | -- | -- | -- | -- | -- 
-1 | login | POST | `/login` | | | `credentials`
 
 
