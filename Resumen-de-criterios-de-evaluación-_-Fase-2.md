@@ -1,6 +1,6 @@
 ### Resumen
 
-Ponderado | Alcance / Criterio | Emplear los conocimientos adquiridos en el módulo Node JS para crear un diseño de interacción entre los principales nodos de una arquitectura modelo - vista - controlador para planear el funcionamiento y la lógica del negocio del API - REST back de C13 App.
+Ponderado | Alcance / Criterio | Emplear los conocimientos adquiridos en el módulo Node JS para crear servicios básicos para los servicios- entidades requeridos en un proyecto.
 -- | -- | --
 10% | C1 | Desplegar una base de datos en Mongo Atlas e implementarla en un proyecto																
 15% | C2 | Construir un servicio que cree una instancia de un modelo - entidad en una base de datos.																
