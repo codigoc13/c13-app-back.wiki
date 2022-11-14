@@ -16,7 +16,7 @@ Los siguientes requisitos son mínimos para que el proyecto sea considerado para
 
 ### Método de evaluación
 - [Método de evaluación - Proyecto Integrador Node JS - C13 App Back - Fase 3 / google sheets](https://docs.google.com/spreadsheets/d/1Pbfl75ubqWX7uoJGo9P2_xskoPRLB5-NC4gnOLM-os4/edit?usp=sharing)
-- [Resumen de criterios de evaluación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n-_-Fase-2#resumen)
+- [Resumen de criterios de evaluación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n-_-Fase-3)
 - [Tabla de calificación](https://github.com/codigoc13/c13-app-back/wiki/Resumen-de-criterios-de-evaluaci%C3%B3n-_-Fase-2#tabla-de-calificaci%C3%B3n)
 
 ### Recursos
