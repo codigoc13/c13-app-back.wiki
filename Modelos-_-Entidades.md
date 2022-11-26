@@ -5,7 +5,7 @@
 const { Schema, model } = require('mongoose')
 
 const UserSchema = Schema({
-  name: {
+  firstName: {
     type: String,
     required: [true, 'El nombre es requerido'],
   },
